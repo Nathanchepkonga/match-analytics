@@ -1,0 +1,1372 @@
+{
+ "slate_id": "2026-11-14",
+ "staked_ksh": null,
+ "won_ksh": null,
+ "notes": "SportPesa Mega Jackpot Pro card 208, Sat 14 - Sun 15 Nov 2026 (EAT). Card read from the jackpots/active feed Thu 12 Nov 14:35 EAT; odds = SportPesa card prices. User (12 Nov): serious research of each game, all matches predicted; recipe from the pool backtest (15/15, multi-book favourites, 2-3 draws on cheapest-draw games). | 12 Nov build: consensus = mean of margin-removed Odibets, Paripesa, Stake (no SportPesa, no Betika); G9 news adjustment; 15/15 drops G12, G13 (smallest favourite chance); S1 = favourites + draws on the three cheapest-draw kept games (G10, G15, G9); S2-S3 chosen by optimiser around S1. Research: data/jackpot_research/2026-11-14/ incl. lead_analyst_checks.md. G10 corrected: Serie B play-offs exist, match decides seeding only. | Thu 12 Nov 15:00: user asked for 3 slips; S1-S3 presented for placing (15/15). Played/stake not yet confirmed. | Sat 14 Nov 17:15 EAT rebuild on latest prices (R22): favourites flipped on G1 (Wimbledon), G6 (Halifax), G13 (Armenio); 15/15 now drops G6, G7; Thursday slips kept in slips_thu_12nov.",
+ "games": [
+  {
+   "n": 1,
+   "sr_id": "sr:match:72341358",
+   "kickoff": "2026-11-14 18:00",
+   "league": "League One",
+   "home": "AFC Wimbledon",
+   "away": "Blackpool FC",
+   "odds": [
+    2.65,
+    3.35,
+    2.49
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.65,
+     3.4,
+     2.5
+    ],
+    "Paripesa (1xBet engine)": [
+     2.69,
+     3.38,
+     2.45
+    ],
+    "Stake.com": [
+     2.65,
+     3.4,
+     2.43
+    ]
+   },
+   "market_probs_thu": [
+    0.3487,
+    0.2737,
+    0.3776
+   ],
+   "market_odds_final": [
+    2.868,
+    3.654,
+    2.648
+   ],
+   "p_under": 0.469,
+   "probs_final": [
+    0.3341,
+    0.2828,
+    0.3832
+   ],
+   "xg_fit": [
+    1.33,
+    1.43
+   ],
+   "profile": "H2H Wimbledon won the last 2 (4-1 Mar 26, 2-0 Oct 25); Wimbledon 18th 13 pts, 6 league games without a win, Stevens out; Blackpool 19th 12 pts, 5 injured, 120 min FA Cup 7 Nov; 9C dry",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.12,
+     3.5,
+     3.2
+    ],
+    "Paripesa (1xBet engine)": [
+     2.19,
+     3.38,
+     3.15
+    ]
+   },
+   "probs_sat": [
+    0.4389,
+    0.28,
+    0.2812
+   ],
+   "score": "1:0",
+   "result": "H"
+  },
+  {
+   "n": 2,
+   "sr_id": "sr:match:72341378",
+   "kickoff": "2026-11-14 18:00",
+   "league": "League One",
+   "home": "Wigan Athletic",
+   "away": "Barnsley FC",
+   "odds": [
+    2.26,
+    3.55,
+    2.85
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.28,
+     3.6,
+     2.85
+    ],
+    "Paripesa (1xBet engine)": [
+     2.3,
+     3.58,
+     2.811
+    ],
+    "Stake.com": [
+     2.22,
+     3.6,
+     2.85
+    ]
+   },
+   "market_probs_thu": [
+    0.4116,
+    0.2596,
+    0.3288
+   ],
+   "market_odds_final": [
+    2.43,
+    3.852,
+    3.041
+   ],
+   "probs_final": [
+    0.4173,
+    0.268,
+    0.3147
+   ],
+   "xg_fit": [
+    1.66,
+    1.43
+   ],
+   "profile": "21st v 23rd; 4 of last 6 H2H 1-1; Barnsley 8 league games without a win, Shepherd ban unverified; Wigan Hogan, Costelloe out, Caldwell linked to Aberdeen (rumour); 7C dry",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.07,
+     3.75,
+     3.1
+    ],
+    "Paripesa (1xBet engine)": [
+     2.13,
+     3.76,
+     2.987
+    ]
+   },
+   "probs_sat": [
+    0.4503,
+    0.2564,
+    0.2933
+   ],
+   "score": "2:1",
+   "result": "H"
+  },
+  {
+   "n": 3,
+   "sr_id": "sr:match:72342358",
+   "kickoff": "2026-11-14 18:00",
+   "league": "League Two",
+   "home": "Bristol Rovers",
+   "away": "Chesterfield FC",
+   "odds": [
+    2.85,
+    3.3,
+    2.25
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.9,
+     3.4,
+     2.3
+    ],
+    "Paripesa (1xBet engine)": [
+     2.866,
+     3.3,
+     2.34
+    ],
+    "Stake.com": [
+     2.85,
+     3.35,
+     2.21
+    ]
+   },
+   "market_probs_thu": [
+    0.321,
+    0.2752,
+    0.4038
+   ],
+   "market_odds_final": [
+    3.116,
+    3.634,
+    2.476
+   ],
+   "p_under": 0.468,
+   "probs_final": [
+    0.307,
+    0.2839,
+    0.4092
+   ],
+   "xg_fit": [
+    1.27,
+    1.49
+   ],
+   "profile": "Rovers 17th, winless in 6 league; Chesterfield 10th, winless in 4 away; Chesterfield won the last 2 H2H; both rotated midweek in the EFL Trophy; 8C dry",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     3,
+     3.5,
+     2.22
+    ],
+    "Paripesa (1xBet engine)": [
+     3.015,
+     3.34,
+     2.23
+    ]
+   },
+   "probs_sat": [
+    0.2958,
+    0.2807,
+    0.4235
+   ],
+   "score": "0:2",
+   "result": "A"
+  },
+  {
+   "n": 4,
+   "sr_id": "sr:match:72342376",
+   "kickoff": "2026-11-14 18:00",
+   "league": "League Two",
+   "home": "Shrewsbury Town",
+   "away": "Oldham Athletic",
+   "odds": [
+    2.5,
+    3.2,
+    2.55
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.6,
+     3.35,
+     2.6
+    ],
+    "Paripesa (1xBet engine)": [
+     2.51,
+     3.18,
+     2.68
+    ],
+    "Stake.com": [
+     2.47,
+     3.3,
+     2.55
+    ]
+   },
+   "market_probs_thu": [
+    0.365,
+    0.2815,
+    0.3534
+   ],
+   "market_odds_final": [
+    2.739,
+    3.552,
+    2.829
+   ],
+   "p_under": 0.517,
+   "probs_final": [
+    0.3705,
+    0.2909,
+    0.3386
+   ],
+   "xg_fit": [
+    1.32,
+    1.25
+   ],
+   "profile": "15th v 18th; Shrewsbury without McMahon-Brown, Jude-Boyd (internationals); new owners (Friedel) since 9 Nov; Oldham rested 10 regulars on Wed; 7C dry",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.44,
+     3.3,
+     2.8
+    ],
+    "Paripesa (1xBet engine)": [
+     2.51,
+     3.16,
+     2.69
+    ]
+   },
+   "probs_sat": [
+    0.38,
+    0.2965,
+    0.3235
+   ],
+   "score": "2:1",
+   "result": "H"
+  },
+  {
+   "n": 5,
+   "sr_id": "sr:match:72740800",
+   "kickoff": "2026-11-14 18:00",
+   "league": "National League",
+   "home": "Hornchurch FC",
+   "away": "Tamworth FC",
+   "odds": [
+    2.18,
+    3.45,
+    2.75
+   ],
+   "book_odds_2026-11-12": {
+    "Paripesa (1xBet engine)": [
+     2.24,
+     3.4,
+     2.733
+    ],
+    "Stake.com": [
+     2.22,
+     3.5,
+     2.75
+    ]
+   },
+   "market_probs_thu": [
+    0.4065,
+    0.2628,
+    0.3307
+   ],
+   "market_odds_final": [
+    2.46,
+    3.805,
+    3.024
+   ],
+   "p_under": 0.432,
+   "probs_final": [
+    0.4122,
+    0.2713,
+    0.3165
+   ],
+   "xg_fit": [
+    1.57,
+    1.36
+   ],
+   "profile": "15th v 20th; Hornchurch lost 4 straight incl. 120-min FA Cup 7 Nov, sub Sandat sent off; Tamworth 14 days without a game (Gateshead postponed); 8C dry",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.3,
+     3.45,
+     2.75
+    ],
+    "Paripesa (1xBet engine)": [
+     2.24,
+     3.4,
+     2.733
+    ]
+   },
+   "probs_sat": [
+    0.4071,
+    0.2747,
+    0.3182
+   ],
+   "score": "2:1",
+   "result": "H"
+  },
+  {
+   "n": 6,
+   "sr_id": "sr:match:72740802",
+   "kickoff": "2026-11-14 18:00",
+   "league": "National League",
+   "home": "Kidderminster Harriers FC",
+   "away": "FC Halifax Town",
+   "odds": [
+    2.47,
+    3.25,
+    2.55
+   ],
+   "book_odds_2026-11-12": {
+    "Paripesa (1xBet engine)": [
+     2.46,
+     3.28,
+     2.46
+    ],
+    "Stake.com": [
+     2.46,
+     3.35,
+     2.55
+    ]
+   },
+   "market_probs_thu": [
+    0.3671,
+    0.2724,
+    0.3605
+   ],
+   "market_odds_final": [
+    2.724,
+    3.671,
+    2.774
+   ],
+   "p_under": 0.476,
+   "probs_final": [
+    0.3728,
+    0.2816,
+    0.3456
+   ],
+   "xg_fit": [
+    1.4,
+    1.34
+   ],
+   "profile": "13th v 10th; no injuries listed (Transfermarkt); Kidderminster won FA Cup 3-0, Halifax lost 0-2 at Cheltenham; 7C dry",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.6,
+     3.25,
+     2.55
+    ],
+    "Paripesa (1xBet engine)": [
+     2.46,
+     3.28,
+     2.46
+    ]
+   },
+   "probs_sat": [
+    0.3442,
+    0.2876,
+    0.3682
+   ],
+   "score": "1:1",
+   "result": "D"
+  },
+  {
+   "n": 7,
+   "sr_id": "sr:match:72203980",
+   "kickoff": "2026-11-14 18:00",
+   "league": "Scottish League 1",
+   "home": "East Fife FC",
+   "away": "Peterhead FC",
+   "odds": [
+    2.47,
+    3.15,
+    2.55
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.5,
+     3.2,
+     2.6
+    ],
+    "Paripesa (1xBet engine)": [
+     2.47,
+     3.22,
+     2.48
+    ],
+    "Stake.com": [
+     2.48,
+     3.2,
+     2.6
+    ]
+   },
+   "market_probs_thu": [
+    0.3643,
+    0.2822,
+    0.3535
+   ],
+   "market_odds_final": [
+    2.745,
+    3.544,
+    2.829
+   ],
+   "p_under": 0.496,
+   "probs_final": [
+    0.3697,
+    0.2916,
+    0.3387
+   ],
+   "xg_fit": [
+    1.36,
+    1.29
+   ],
+   "profile": "6th v 7th; Arfield's first game as East Fife manager (appointed 8 Nov); Peterhead won 4 of last 5 H2H; 8C dry",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.55,
+     3.15,
+     2.65
+    ],
+    "Paripesa (1xBet engine)": [
+     2.47,
+     3.22,
+     2.48
+    ]
+   },
+   "probs_sat": [
+    0.3667,
+    0.2943,
+    0.339
+   ],
+   "score": "1:0",
+   "result": "H"
+  },
+  {
+   "n": 8,
+   "sr_id": "sr:match:72477598",
+   "kickoff": "2026-11-14 18:15",
+   "league": "LaLiga 2",
+   "home": "Real Sociedad B",
+   "away": "Sporting Gijon",
+   "odds": [
+    2.39,
+    3.2,
+    2.9
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.42,
+     3.2,
+     2.9
+    ],
+    "Paripesa (1xBet engine)": [
+     2.508,
+     3.225,
+     3.0
+    ],
+    "Stake.com": [
+     2.36,
+     3.2,
+     2.9
+    ]
+   },
+   "market_probs_thu": [
+    0.3869,
+    0.2928,
+    0.3203
+   ],
+   "market_odds_final": [
+    2.585,
+    3.415,
+    3.122
+   ],
+   "p_under": 0.497,
+   "probs_final": [
+    0.3918,
+    0.302,
+    0.3062
+   ],
+   "xg_fit": [
+    1.4,
+    1.23
+   ],
+   "profile": "RS B 17th v Sporting 7th; Sporting without Casas, Sarco, Konrad, Otero facing a ban (red after full time 8 Nov); Sporting won the last 2 H2H 1-0; 18C",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.12,
+     3.35,
+     3.35
+    ],
+    "Paripesa (1xBet engine)": [
+     2.145,
+     3.4,
+     3.545
+    ]
+   },
+   "probs_sat": [
+    0.4489,
+    0.2888,
+    0.2623
+   ],
+   "score": "2:2",
+   "result": "D"
+  },
+  {
+   "n": 9,
+   "sr_id": "sr:match:68932766",
+   "kickoff": "2026-11-14 20:00",
+   "league": "UEFA Nations League",
+   "home": "Georgia",
+   "away": "Hungary",
+   "odds": [
+    3.05,
+    3.05,
+    2.47
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     3.15,
+     3.15,
+     2.55
+    ],
+    "Paripesa (1xBet engine)": [
+     3.135,
+     3.135,
+     2.541
+    ],
+    "Stake.com": [
+     2.95,
+     3.0,
+     2.41
+    ]
+   },
+   "market_probs_thu": [
+    0.31,
+    0.3083,
+    0.3817
+   ],
+   "market_odds_final": [
+    3.235,
+    3.235,
+    2.62
+   ],
+   "p_under": 0.62,
+   "probs_final": [
+    0.2767,
+    0.3275,
+    0.3958
+   ],
+   "xg_fit": [
+    0.96,
+    1.19
+   ],
+   "profile": "Georgia 4th 2 pts, 0 goals; Hungary 2nd 7 pts chasing promotion, no away fans; Hungary 1-0 on 2 Oct; ref Berka (CZE); 13.5C dry",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     3.45,
+     3.3,
+     2.28
+    ],
+    "Paripesa (1xBet engine)": [
+     3.26,
+     3.16,
+     2.45
+    ]
+   },
+   "probs_sat": [
+    0.276,
+    0.3091,
+    0.4149
+   ],
+   "score": "0:2",
+   "result": "A"
+  },
+  {
+   "n": 10,
+   "sr_id": "sr:match:68823478",
+   "kickoff": "2026-11-14 22:30",
+   "league": "Brasileiro Serie B",
+   "home": "Criciuma EC",
+   "away": "Gremio Novorizontino",
+   "odds": [
+    2.65,
+    3.0,
+    2.46
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.8,
+     3.1,
+     2.55
+    ],
+    "Paripesa (1xBet engine)": [
+     2.75,
+     2.94,
+     2.61
+    ],
+    "Stake.com": [
+     2.7,
+     3.05,
+     2.47
+    ]
+   },
+   "market_probs_thu": [
+    0.3345,
+    0.3037,
+    0.3618
+   ],
+   "market_odds_final": [
+    2.99,
+    3.293,
+    2.764
+   ],
+   "p_under": 0.561,
+   "probs_final": [
+    0.32,
+    0.3134,
+    0.3666
+   ],
+   "xg_fit": [
+    1.14,
+    1.24
+   ],
+   "profile": "Final round: Novorizontino 1st 70 (title with a draw), Criciuma 4th 62 (seeding for play-off v Fortaleza); Criciuma without Hermes, Eduardo; home 11-4-3; 28C",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.8,
+     3.1,
+     2.55
+    ],
+    "Paripesa (1xBet engine)": [
+     2.88,
+     2.95,
+     2.5
+    ]
+   },
+   "probs_sat": [
+    0.3121,
+    0.3161,
+    0.3718
+   ],
+   "score": "0:1",
+   "result": "A"
+  },
+  {
+   "n": 11,
+   "sr_id": "sr:match:72477596",
+   "kickoff": "2026-11-14 23:00",
+   "league": "LaLiga 2",
+   "home": "Real Oviedo",
+   "away": "Girona FC",
+   "odds": [
+    2.33,
+    3.2,
+    2.95
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.36,
+     3.25,
+     2.95
+    ],
+    "Paripesa (1xBet engine)": [
+     2.361,
+     3.4,
+     3.08
+    ],
+    "Stake.com": [
+     2.3,
+     3.25,
+     2.95
+    ]
+   },
+   "market_probs_thu": [
+    0.4014,
+    0.2847,
+    0.3139
+   ],
+   "market_odds_final": [
+    2.491,
+    3.512,
+    3.186
+   ],
+   "p_under": 0.503,
+   "probs_final": [
+    0.4065,
+    0.2935,
+    0.3
+   ],
+   "xg_fit": [
+    1.42,
+    1.2
+   ],
+   "profile": "8th v 9th, both 21 pts; Raul's debut as Oviedo coach; Girona without Vanat, Asprilla (top scorers), Junior; Oviedo 1-0 Jan 26; 12C dry",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.43,
+     3.2,
+     2.9
+    ],
+    "Paripesa (1xBet engine)": [
+     2.506,
+     3.195,
+     3.03
+    ]
+   },
+   "probs_sat": [
+    0.3888,
+    0.3056,
+    0.3056
+   ],
+   "score": "1:2",
+   "result": "A"
+  },
+  {
+   "n": 12,
+   "sr_id": "sr:match:76427132",
+   "kickoff": "2026-11-15 00:00",
+   "league": "Argentina Primera B",
+   "home": "Club Comunicaciones",
+   "away": "Arsenal de Sarandi",
+   "odds": [
+    2.7,
+    2.8,
+    2.5
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.8,
+     2.9,
+     2.6
+    ],
+    "Paripesa (1xBet engine)": [
+     2.75,
+     2.86,
+     2.47
+    ]
+   },
+   "market_probs_thu": [
+    0.3269,
+    0.315,
+    0.358
+   ],
+   "market_odds_final": [
+    3.059,
+    3.174,
+    2.793
+   ],
+   "probs_final": [
+    0.3126,
+    0.3248,
+    0.3626
+   ],
+   "xg_fit": [
+    0.99,
+    1.08
+   ],
+   "profile": "Reducido QF 1st leg, 9th v 2nd; Arsenal won both 2026 meetings; Arsenal away 7-10-4; ref Meneses; 25C",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     3.15,
+     2.9,
+     2.35
+    ],
+    "Paripesa (1xBet engine)": [
+     3.205,
+     2.92,
+     2.22
+    ]
+   },
+   "probs_sat": [
+    0.2739,
+    0.3225,
+    0.4036
+   ],
+   "score": "2:3",
+   "result": "A"
+  },
+  {
+   "n": 13,
+   "sr_id": "sr:match:76427128",
+   "kickoff": "2026-11-14 21:30",
+   "league": "Argentina Primera B",
+   "home": "CD Armenio",
+   "away": "CS Italiano",
+   "odds": [
+    2.7,
+    2.7,
+    2.65
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.75,
+     2.75,
+     2.7
+    ],
+    "Paripesa (1xBet engine)": [
+     2.68,
+     2.79,
+     2.58
+    ]
+   },
+   "market_probs_thu": [
+    0.3323,
+    0.3258,
+    0.3419
+   ],
+   "market_odds_final": [
+    3.009,
+    3.07,
+    2.925
+   ],
+   "probs_final": [
+    0.3178,
+    0.336,
+    0.3463
+   ],
+   "xg_fit": [
+    0.97,
+    1.02
+   ],
+   "profile": "Reducido QF 1st leg, 8th v 3rd; each won 1-0 at home in 2026; ref Mastroieni; AFA summer hours may move the 15:30 kickoff; 27C",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.5,
+     2.7,
+     3.1
+    ],
+    "Paripesa (1xBet engine)": [
+     2.395,
+     2.76,
+     3.06
+    ]
+   },
+   "probs_sat": [
+    0.3756,
+    0.3428,
+    0.2816
+   ],
+   "score": "1:0",
+   "result": "H"
+  },
+  {
+   "n": 14,
+   "sr_id": "sr:match:72531664",
+   "kickoff": "2026-11-15 14:00",
+   "league": "Liga Portugal 2",
+   "home": "Amarante FC",
+   "away": "FC Felgueiras 1932",
+   "odds": [
+    2.36,
+    2.95,
+    2.9
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.44,
+     3.05,
+     3.0
+    ],
+    "Paripesa (1xBet engine)": [
+     2.41,
+     2.98,
+     3.045
+    ],
+    "Stake.com": [
+     2.38,
+     2.95,
+     2.9
+    ]
+   },
+   "market_probs_thu": [
+    0.3826,
+    0.3081,
+    0.3093
+   ],
+   "market_odds_final": [
+    2.614,
+    3.246,
+    3.233
+   ],
+   "p_under": 0.608,
+   "probs_final": [
+    0.3872,
+    0.3174,
+    0.2955
+   ],
+   "xg_fit": [
+    1.19,
+    1.02
+   ],
+   "profile": "14th v 15th; Felgueiras sacked Moreno 10 Nov (interim), no win in 6; Amarante unbeaten in 7 H2H (old); rain about 80%, 14C",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.43,
+     3.05,
+     3
+    ],
+    "Paripesa (1xBet engine)": [
+     2.41,
+     2.98,
+     3.045
+    ]
+   },
+   "probs_sat": [
+    0.3886,
+    0.3176,
+    0.2937
+   ],
+   "score": "1:1",
+   "result": "D"
+  },
+  {
+   "n": 15,
+   "sr_id": "sr:match:72578454",
+   "kickoff": "2026-11-15 14:30",
+   "league": "Russian First League",
+   "home": "FK Ufa",
+   "away": "Spartak Kostroma",
+   "odds": [
+    2.4,
+    2.95,
+    2.75
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.48,
+     3.0,
+     2.8
+    ],
+    "Paripesa (1xBet engine)": [
+     2.625,
+     3.08,
+     2.926
+    ]
+   },
+   "market_probs_thu": [
+    0.3662,
+    0.3074,
+    0.3264
+   ],
+   "market_odds_final": [
+    2.731,
+    3.253,
+    3.064
+   ],
+   "probs_final": [
+    0.3709,
+    0.317,
+    0.3121
+   ],
+   "xg_fit": [
+    1.13,
+    1.02
+   ],
+   "profile": "9th v 6th; Ufa 1 win in 6, coach called last game the worst of the season; Kostroma lost 0-4 to leaders; H2H 1-1, 0-1, 0-0; light rain 5C",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.46,
+     3,
+     2.85
+    ],
+    "Paripesa (1xBet engine)": [
+     2.625,
+     3.08,
+     2.926
+    ]
+   },
+   "probs_sat": [
+    0.3729,
+    0.3174,
+    0.3097
+   ],
+   "score": "3:3",
+   "result": "D"
+  },
+  {
+   "n": 16,
+   "sr_id": "sr:match:72531676",
+   "kickoff": "2026-11-15 17:00",
+   "league": "Liga Portugal 2",
+   "home": "Portimonense",
+   "away": "Academica de Coimbra",
+   "odds": [
+    2.18,
+    3.15,
+    3.0
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.25,
+     3.3,
+     3.15
+    ],
+    "Paripesa (1xBet engine)": [
+     2.14,
+     3.26,
+     3.28
+    ]
+   },
+   "market_probs_thu": [
+    0.4252,
+    0.2844,
+    0.2903
+   ],
+   "market_odds_final": [
+    2.352,
+    3.516,
+    3.444
+   ],
+   "p_under": 0.541,
+   "probs_final": [
+    0.43,
+    0.2929,
+    0.2772
+   ],
+   "xg_fit": [
+    1.39,
+    1.08
+   ],
+   "profile": "10th v 6th; Portimonense 10 goals in 12, Academica 23; Gui Silva back for Academica; no recent H2H; 20C dry",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.22,
+     3.3,
+     3.15
+    ],
+    "Paripesa (1xBet engine)": [
+     2.27,
+     3.22,
+     3.045
+    ]
+   },
+   "probs_sat": [
+    0.4192,
+    0.2939,
+    0.2868
+   ],
+   "score": "0:0",
+   "result": "D"
+  },
+  {
+   "n": 17,
+   "sr_id": "sr:match:72531672",
+   "kickoff": "2026-11-15 18:30",
+   "league": "Liga Portugal 2",
+   "home": "FC Penafiel",
+   "away": "Lusitania Lourosa",
+   "odds": [
+    2.21,
+    3.1,
+    3.0
+   ],
+   "book_odds_2026-11-12": {
+    "Odibets": [
+     2.28,
+     3.2,
+     3.1
+    ],
+    "Paripesa (1xBet engine)": [
+     2.31,
+     2.89,
+     3.33
+    ]
+   },
+   "market_probs_thu": [
+    0.4048,
+    0.3058,
+    0.2894
+   ],
+   "market_odds_final": [
+    2.47,
+    3.27,
+    3.456
+   ],
+   "p_under": 0.548,
+   "probs_final": [
+    0.4092,
+    0.3147,
+    0.2761
+   ],
+   "xg_fit": [
+    1.34,
+    1.08
+   ],
+   "profile": "1st v 4th; Penafiel 3 straight wins; Lourosa 4 rounds without a win; H2H 2-0, 0-0; heavy rain and gusts to about 55-59 km/h forecast",
+   "book_odds_2026-11-14_1715": {
+    "Odibets": [
+     2.23,
+     3.15,
+     3.3
+    ],
+    "Paripesa (1xBet engine)": [
+     2.28,
+     2.91,
+     3.37
+    ]
+   },
+   "probs_sat": [
+    0.4172,
+    0.3165,
+    0.2663
+   ],
+   "score": "1:2",
+   "result": "A"
+  }
+ ],
+ "tipsters": [],
+ "slips": [
+  {
+   "name": "S1",
+   "category": "15/15",
+   "style": "15of15 Sat-prices fav+3draws",
+   "picks": "H H A H H - - H A D H A D H D H H",
+   "played": null,
+   "reasons": {
+    "10": "draw-rule",
+    "13": "draw-rule",
+    "15": "draw-rule"
+   },
+   "reason_text": {
+    "10": "draw-rule: cheapest-draw kept game (5.6 pts); a draw wins Novorizontino the title; Criciuma already in the play-off (seeding only)",
+    "13": "draw-rule: cheapest draw on the card (3.3 pts); Reducido QF 1st leg, second leg at Italiano 21 Nov; P(under) .67",
+    "15": "draw-rule: 5.6 pts; last 3 meetings 1-1, 0-1, 0-0; both 1 win in last 6; P(under) .63",
+    "_draw_cost": "P(>=10/15) 3.15% v favourites 3.83%; set of 3 6.75%"
+   },
+   "score": "8/15"
+  },
+  {
+   "name": "S2",
+   "category": "15/15",
+   "style": "15of15 partner(optimiser, S1 fixed, max 3 changes)",
+   "picks": "H H A D H - - H A D H D D H H H H",
+   "played": null,
+   "reasons": {
+    "4": "coverage",
+    "10": "draw-rule",
+    "12": "coverage",
+    "13": "draw-rule"
+   },
+   "reason_text": {
+    "4": "near-even (gap 5.7); Shrewsbury without McMahon-Brown, Jude-Boyd (Shropshire Star 10 Nov); Oldham rested regulars Wed",
+    "10": "draw-rule: cheapest-draw kept game (5.6 pts); a draw wins Novorizontino the title; Criciuma already in the play-off (seeding only)",
+    "12": "Reducido QF 1st leg, second leg at Arsenal 21 Nov (SoloAscenso 11 Nov); Arsenal away 7W 10D 4L, 17 goals in 21 (BetExplorer table 12 Nov); draw 32% (Sat prices)",
+    "13": "draw-rule: cheapest draw on the card (3.3 pts); Reducido QF 1st leg, second leg at Italiano 21 Nov; P(under) .67",
+    "_draw_cost": "P(>=10/15) 2.73% v favourites 3.83%; set of 3 6.75%"
+   },
+   "score": "5/15"
+  },
+  {
+   "name": "S3",
+   "category": "15/15",
+   "style": "15of15 partner(optimiser, S1 fixed, max 3 changes)",
+   "picks": "H H A A H - - H A A H A D D D H H",
+   "played": null,
+   "reasons": {
+    "4": "coverage",
+    "13": "draw-rule",
+    "14": "coverage",
+    "15": "draw-rule"
+   },
+   "reason_text": {
+    "4": "near-even (gap 5.7); Shrewsbury without McMahon-Brown, Jude-Boyd (Shropshire Star 10 Nov); Oldham rested regulars Wed",
+    "13": "draw-rule: cheapest draw on the card (3.3 pts); Reducido QF 1st leg, second leg at Italiano 21 Nov; P(under) .67",
+    "14": "relegation six-pointer 14th v 15th; Felgueiras ended Moreno's contract 10 Nov, interim coach (Record / Noticias ao Minuto 10-11 Nov); rain likelihood about 80% (Open-Meteo, read 12 Nov); P(under) .61",
+    "15": "draw-rule: 5.6 pts; last 3 meetings 1-1, 0-1, 0-0; both 1 win in last 6; P(under) .63",
+    "_draw_cost": "P(>=10/15) 2.87% v favourites 3.83%; set of 3 6.75%"
+   },
+   "score": "9/15"
+  }
+ ],
+ "prediction_17": {
+  "picks": "A H A H H H H H D D H D D H D H H",
+  "draws": 5,
+  "note": "17/17 version of S1: G12 and G13 are two-leg first legs with draw cost 4.3 and 1.6; 5 draws (user rule allows 3-5)"
+ },
+ "chances": {
+  "method": "probs_final (multi-book consensus, G9 news adj, R23 tilt); 400k simulations; exact enumeration for partner search",
+  "par_random_slip": 5.0,
+  "per_slip": {
+   "S1": {
+    "expected": 5.72,
+    "P>=10": 2.35,
+    "P>=11": 0.6,
+    "P>=12": 0.116,
+    "all_15": "1 in 2,056,530"
+   },
+   "S2": {
+    "expected": 5.64,
+    "P>=10": 2.07,
+    "P>=11": 0.51,
+    "P>=12": 0.102,
+    "all_15": "1 in 2,641,901"
+   },
+   "S3": {
+    "expected": 5.58,
+    "P>=10": 1.93,
+    "P>=11": 0.47,
+    "P>=12": 0.084,
+    "all_15": "1 in 3,116,002"
+   },
+   "favourites": {
+    "expected": 5.89,
+    "P>=10": 2.91,
+    "P>=11": 0.79,
+    "P>=12": 0.164,
+    "all_15": "1 in 1,243,310"
+   }
+  },
+  "set_S1_S3": {
+   "expected_best": 6.9,
+   "P_any>=10": 5.82,
+   "P_any>=11": 1.54,
+   "P_any>=12": 0.298
+  },
+  "draw_cost": {
+   "S1_vs_favourites_P>=10": "2.91 -> 2.35",
+   "partners_free_no_draw_rule": 6.54,
+   "partners_3to5_draws_used": 5.84,
+   "partners_3to5_draws_cheapest_draw_games_only": 5.49
+  }
+ },
+ "tipsters_note": "Not collected for card 208 (R16: tie-breaker only; no change used one).",
+ "slips_thu_12nov": [
+  {
+   "name": "S1",
+   "style": "15of15-main-fav+3draws(cheapest-draw, pool backtest)",
+   "category": "15/15",
+   "picks": "A H A H H H H H D D H - - H D H H",
+   "played": null,
+   "reasons": {
+    "9": "draw-rule",
+    "10": "draw-rule",
+    "15": "draw-rule"
+   },
+   "reason_text": {
+    "9": "3rd-cheapest draw on the card (fav-draw 6.8 pts); Georgia 0 goals in 4 NL games, Kvaratskhelia out (ACL), Mikautadze + Altunashvili ill (Nemzeti Sport 12 Nov), P(under 2.5) .62",
+    "10": "cheapest draw (5.3 pts); a draw wins Novorizontino the title (O Povo 10 Nov); Criciuma already in the play-off v Fortaleza, game decides seeding only (ge.globo 11 Nov); P(under) .56",
+    "15": "2nd-cheapest draw (5.4 pts); last 3 H2H 1-1, 0-1, 0-0, none over 2.5 in last 6 (BetExplorer); both sides 1 win in last 6; P(under) .63",
+    "_draw_cost": "favourites P(>=10) 2.91% -> S1 2.35%; crowd under-plays draws, so a winning S1 is shared about 2.6x less (pool backtest, exploratory)"
+   },
+   "score": "6/15"
+  },
+  {
+   "name": "S2",
+   "style": "15of15-partner(optimiser, fixed S1)",
+   "category": "15/15",
+   "picks": "A H A D H A D H A A H - - D H H H",
+   "played": null,
+   "reasons": {
+    "4": "coverage",
+    "6": "coverage",
+    "7": "coverage",
+    "14": "coverage"
+   },
+   "reason_text": {
+    "4": "tail-optimiser partner with S1 fixed (max P(any >=10/15)), 3-5 draws; near-even game (top two within 5 pts) or cheapest-draw game",
+    "6": "tail-optimiser partner with S1 fixed (max P(any >=10/15)), 3-5 draws; near-even game (top two within 5 pts) or cheapest-draw game",
+    "7": "tail-optimiser partner with S1 fixed (max P(any >=10/15)), 3-5 draws; near-even game (top two within 5 pts) or cheapest-draw game",
+    "14": "tail-optimiser partner with S1 fixed (max P(any >=10/15)), 3-5 draws; near-even game (top two within 5 pts) or cheapest-draw game",
+    "_draw_cost": "set P(any >=10): free partners 6.54% v 3-5-draw partners 5.84% v draws on cheapest-draw games only 5.49%"
+   },
+   "score": "6/15"
+  },
+  {
+   "name": "S3",
+   "style": "15of15-partner(optimiser, fixed S1)",
+   "category": "15/15",
+   "picks": "D H A A H D A H A D H - - H H H H",
+   "played": null,
+   "reasons": {
+    "1": "coverage",
+    "4": "coverage",
+    "6": "coverage",
+    "7": "coverage",
+    "10": "coverage"
+   },
+   "reason_text": {
+    "1": "tail-optimiser partner with S1 fixed (max P(any >=10/15)), 3-5 draws; near-even game (top two within 5 pts) or cheapest-draw game",
+    "4": "tail-optimiser partner with S1 fixed (max P(any >=10/15)), 3-5 draws; near-even game (top two within 5 pts) or cheapest-draw game",
+    "6": "tail-optimiser partner with S1 fixed (max P(any >=10/15)), 3-5 draws; near-even game (top two within 5 pts) or cheapest-draw game",
+    "7": "tail-optimiser partner with S1 fixed (max P(any >=10/15)), 3-5 draws; near-even game (top two within 5 pts) or cheapest-draw game",
+    "10": "tail-optimiser partner with S1 fixed (max P(any >=10/15)), 3-5 draws; near-even game (top two within 5 pts) or cheapest-draw game",
+    "_draw_cost": "set P(any >=10): free partners 6.54% v 3-5-draw partners 5.84% v draws on cheapest-draw games only 5.49%"
+   },
+   "score": "5/15"
+  }
+ ],
+ "chances_sat": {
+  "per_slip": {
+   "S1": {
+    "expected": 5.96,
+    "P>=10": 3.15,
+    "P>=12": 0.155,
+    "all_15": "1 in 1,129,965"
+   },
+   "S2": {
+    "expected": 5.85,
+    "P>=10": 2.73,
+    "P>=12": 0.152,
+    "all_15": "1 in 1,542,736"
+   },
+   "S3": {
+    "expected": 5.89,
+    "P>=10": 2.87,
+    "P>=12": 0.151,
+    "all_15": "1 in 1,381,146"
+   },
+   "favourites": {
+    "expected": 6.1,
+    "P>=10": 3.83,
+    "P>=12": 0.232,
+    "all_15": "1 in 746,323"
+   }
+  },
+  "set_P_any>=10": 6.75,
+  "S1_value_ratio_vs_fav": 2.3,
+  "note": "Sat 17:15 prices (Odibets + Paripesa; Thursday Stake dropped as stale), R23 tilt; G9 illness adjustment removed (Mikautadze reported fit); 15/15 drops G6, G7"
+ },
+ "result_note": "Card 208 finished 15 Nov. Saturday slips S1 8/15, S2 5/15, S3 9/15 (bonus needs 10). Thursday slips S1 6/15. Saturday favourites 9/15. Played/stake not reported by the user."
+}

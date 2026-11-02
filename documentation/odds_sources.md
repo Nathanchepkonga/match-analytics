@@ -36,3 +36,7 @@ Open https://paripesa.co.ke/en/line/football, then fetch:
 2. **Average the sites:** treat the Kenyan Sportradar group as one source.
 3. **Save to the slate:** write the result as `market_probs_<when>` and `market_odds_final`.
 4. **Compare snapshots:** look for favourite flips and moves of 3+ points.
+
+## Team news (past-week news search, from 12 Nov 2026)
+- Bing News filtered to the past week (`&qft=interval%3d%228%22`) gave current articles when web search gave old ones. From the open page, `fetch('/news/search?q=...&qft=interval%3d%228%22')` runs many queries at once; parse `.news-card` (title, `.snippet`, `.source`, `url` attribute).
+- Local-language queries found the decisive items on card 208: Hungarian press for Georgia's illness news, ge.globo / O Povo for the Serie B play-off rules, AS for Girona's absentees, Shropshire Star for Shrewsbury's call-ups.

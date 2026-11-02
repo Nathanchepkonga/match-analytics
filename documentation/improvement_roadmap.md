@@ -33,6 +33,8 @@ Each has a test, a sample size to wait for, and a status. Decide only when the s
 
 | Q11 | Which **jackpot product and category** gives the best bonus chance per shilling? | `mega_categories()`; replay archive payouts; compare the midweek 13 (no category choice) | 30 more Mega cards for payouts | **Answered for now: Mega 15/15** (4.2% v 1.2% bonus chance per slip; real-payout replay 3 wins v 1). Re-check payouts as cards arrive |
 
+| Q12 | Which **slip structure** earns most from real pool payouts? | `python -m src.pool_backtest` (real per-winner payouts) | 30 more Mega cards | 12 Nov: favourites + 2-3 draws (cheapest-draw games) returned about 90-100 per KSh 99 v 41 for favourites (91% bootstrap); not profitable without its best cards |
+
 ## 3. What every slate must record (so the questions above can be answered)
 
 - **Odds snapshots** from each site, with the time: Monday, the day before, match morning. No Betika (user rule).
@@ -48,6 +50,8 @@ Each has a test, a sample size to wait for, and a status. Decide only when the s
 | Archive update after each Mega card | keeps Q3, Q4 and Q9 growing; football-data posts weekend odds a day or two later | manual: see project memory and documentation/odds_sources.md; could become a Monday scheduled task |
 | One script for the multi-site odds pull | the browser steps take time on match day | recipe written (odds_sources.md); not yet scripted |
 | Agents in their own browser tab | collisions on 15-16 Oct | done (agent files) |
+| Current team news via past-week news search | agents' web search returned old articles (card 205, 208); Bing News past week plus local-language queries found the decisive facts on card 208 | done 12 Nov (agent files, odds_sources.md) |
+| Verify competition format before motivation reasoning | card 208 G10: a researcher assumed Serie B had no play-offs; it does, so the game decides only seeding | done 12 Nov (agent files) |
 | Ledger reports for change types and reasons | separates what pays from what costs | done (`change_types`, `reason_report`) |
 | Save the jackpot work in git | about 30 files of work are untracked, and the remote belongs to the original app's author | waiting for the user's decision (own repository or branch) |
 | A jackpot page in the Streamlit app (ledger, archive, slips) | easier review than the command line | optional |

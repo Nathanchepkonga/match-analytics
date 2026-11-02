@@ -70,11 +70,10 @@ Research is scoped by the user's 200-factor checklist (documentation/factor_chec
 
 ## What the ledger says about changes (updated 18 Oct 2026; `python -m src.jackpot_ledger`, table "draw picks v side switches")
 
-- **Side switches** (backing the other team on a near-even game, with a dated news fact) were right 37% of the time against 41% for the favourite (46 distinct calls). That's close to break-even.
-  - On 16 Oct the three news-backed switches went 3 for 3: UCD after Wexford's two bans, Trelleborg with Ruuska back, and Nancy after late money.
+- **All side switches** (every reason mixed: optimiser, research model, coverage, news) were right 37% of the time against 41% for the favourite (46 distinct calls). This is NOT a figure for news-backed switches: only 1 call is tagged `news`, so their value is unknown (roadmap Q1).
 - **Draw picks** were right 25% of the time against 39% for the favourite (36 distinct calls), about what the prices said. Every forced draw costs around 14 points of hit rate.
 - When the user's draw rule (R24) applies, use its minimum, put the draws where the draw price is closest to the favourite, and state the cost.
-- When the user's rules leave room, prefer a news-backed side switch over an extra draw.
+- When the user's rules leave room, a side switch has cost less than an extra draw so far, but that isn't proof; tag the reason so it can be tested.
 - **One slip only:** use the favourites on the latest consensus, plus the user's minimum number of draws on the cheapest-draw games. Never spread a single slip across long shots.
 
 

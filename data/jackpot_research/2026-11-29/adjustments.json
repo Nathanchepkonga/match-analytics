@@ -1,0 +1,38 @@
+{
+ "12": {
+  "points": [
+   1.0,
+   0.5,
+   -1.5
+  ],
+  "reason": "news",
+  "fact": "Rennes: Foot Mercato 27 Nov reports the club decided to push coach Haise out (RMC: not confirmed); Cresswell reportedly ineligible v his loan club Toulouse; 1xBet last moved 27 Nov 10:02, before the report"
+ },
+ "5": {
+  "points": [
+   0.5,
+   0.5,
+   -1.0
+  ],
+  "reason": "news",
+  "fact": "Bournemouth: Kroupi fever, Gannon-Doak sickness (26-27 Nov) on top of 2.6 days' rest after Thursday in Vigo"
+ },
+ "16": {
+  "points": [
+   1.0,
+   0.0,
+   -1.0
+  ],
+  "reason": "news",
+  "fact": "Dortmund: Guirassy trained Friday, 'an option' (27 Nov); 1xBet unchanged since 22 Nov, before both teams' midweek games"
+ },
+ "2": {
+  "points": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "reason": "watch",
+  "fact": "Genk Smets 2-match ban appeal ruling pending; no adjustment until known"
+ }
+}
