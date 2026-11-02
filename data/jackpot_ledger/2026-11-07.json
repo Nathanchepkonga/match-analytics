@@ -1,0 +1,248 @@
+{
+ "slate_id": "2026-11-07",
+ "staked_ksh": null,
+ "won_ksh": null,
+ "notes": "SportPesa Mega Jackpot Pro card 207, Sat 7 - Sun 8 Nov 2026. Games 1-4 had been played when the user asked (Sun 15:55 EAT, 5 min before game 5), so only a 13/13 slip was possible. 3 slips built in minutes from the pasted SportPesa odds (games 1-4 odds from the 6 Nov widget read): optimiser, 3 draws each, no research. Whether the user placed them is unknown. Results pasted 12 Nov: 13 open games had 6 draws.",
+ "games": [
+  {
+   "n": 1,
+   "home": "Aberdeen FC",
+   "away": "Hibernian FC",
+   "odds": [
+    2.43,
+    3.35,
+    2.7
+   ],
+   "result": "A",
+   "score": "0:4"
+  },
+  {
+   "n": 2,
+   "home": "Pau FC",
+   "away": "FC Nantes",
+   "odds": [
+    2.85,
+    3.15,
+    2.4
+   ],
+   "result": "A",
+   "score": "0:2"
+  },
+  {
+   "n": 3,
+   "home": "Grasshopper Club Zurich",
+   "away": "Lausanne-Sport",
+   "odds": [
+    2.35,
+    3.55,
+    2.7
+   ],
+   "result": "D",
+   "score": "1:1"
+  },
+  {
+   "n": 4,
+   "home": "RAAL La Louviere",
+   "away": "Cercle Brugge",
+   "odds": [
+    2.65,
+    3.45,
+    2.6
+   ],
+   "result": "A",
+   "score": "0:1"
+  },
+  {
+   "n": 5,
+   "home": "IFK Goteborg",
+   "away": "Malmo FF",
+   "odds": [
+    2.55,
+    3.4,
+    2.5
+   ],
+   "result": "D",
+   "score": "0:0"
+  },
+  {
+   "n": 6,
+   "home": "WSG Tirol",
+   "away": "FK Austria Wien",
+   "odds": [
+    2.48,
+    3.35,
+    2.43
+   ],
+   "result": "D",
+   "score": "1:1"
+  },
+  {
+   "n": 7,
+   "home": "TSV Hartberg",
+   "away": "SCR Altach",
+   "odds": [
+    2.21,
+    3.4,
+    2.75
+   ],
+   "result": "H",
+   "score": "3:0"
+  },
+  {
+   "n": 8,
+   "home": "NK Brinje Grosuplje",
+   "away": "Aluminij Kidricevo",
+   "odds": [
+    2.46,
+    3.2,
+    2.55
+   ],
+   "result": "H",
+   "score": "1:0"
+  },
+  {
+   "n": 9,
+   "home": "Virtus Entella",
+   "away": "Modena FC",
+   "odds": [
+    3.15,
+    3.15,
+    2.19
+   ],
+   "result": "A",
+   "score": "0:2"
+  },
+  {
+   "n": 10,
+   "home": "IF Brommapojkarna",
+   "away": "Mjallby AIF",
+   "odds": [
+    2.31,
+    3.35,
+    2.85
+   ],
+   "result": "D",
+   "score": "0:0"
+  },
+  {
+   "n": 11,
+   "home": "Carrarese Calcio",
+   "away": "Sampdoria Genoa",
+   "odds": [
+    2.29,
+    3.15,
+    3.0
+   ],
+   "result": "A",
+   "score": "0:1"
+  },
+  {
+   "n": 12,
+   "home": "Le Havre AC",
+   "away": "FC Lorient",
+   "odds": [
+    2.95,
+    3.3,
+    2.5
+   ],
+   "result": "A",
+   "score": "0:2"
+  },
+  {
+   "n": 13,
+   "home": "Stade Brest 29",
+   "away": "Olympique Lyon",
+   "odds": [
+    2.8,
+    3.5,
+    2.5
+   ],
+   "result": "H",
+   "score": "2:0"
+  },
+  {
+   "n": 14,
+   "home": "Manchester United",
+   "away": "Aston Villa",
+   "odds": [
+    2.18,
+    3.8,
+    3.15
+   ],
+   "result": "D",
+   "score": "4:4"
+  },
+  {
+   "n": 15,
+   "home": "FC Viktoria Plzen",
+   "away": "Sparta Prague",
+   "odds": [
+    2.48,
+    3.35,
+    2.5
+   ],
+   "result": "D",
+   "score": "1:1"
+  },
+  {
+   "n": 16,
+   "home": "Fredrikstad FK",
+   "away": "SK Brann",
+   "odds": [
+    2.75,
+    3.85,
+    2.19
+   ],
+   "result": "D",
+   "score": "2:2"
+  },
+  {
+   "n": 17,
+   "home": "L.R. Vicenza",
+   "away": "US Cremonese",
+   "odds": [
+    3.0,
+    3.2,
+    2.27
+   ],
+   "result": "A",
+   "score": "1:4"
+  }
+ ],
+ "tipsters": [],
+ "slips": [
+  {
+   "name": "S1",
+   "style": "rushed-13of13-3draws",
+   "picks": "- - - - A A H D A H H D A H D A A",
+   "played": null,
+   "reasons": {
+    "8": "draw-rule",
+    "12": "draw-rule",
+    "15": "draw-rule"
+   }
+  },
+  {
+   "name": "S2",
+   "style": "rushed-13of13-3draws",
+   "picks": "- - - - D D H H A H H A D H H A A",
+   "played": null,
+   "reasons": {
+    "5": "draw-rule",
+    "6": "draw-rule",
+    "13": "draw-rule"
+   }
+  },
+  {
+   "name": "S3",
+   "style": "rushed-13of13-3draws",
+   "picks": "- - - - D H H D A D H A A H A A A",
+   "played": null,
+   "reasons": {
+    "5": "draw-rule",
+    "8": "draw-rule",
+    "10": "draw-rule"
+   }
+  }
+ ]
+}

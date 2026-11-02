@@ -3,7 +3,7 @@
 **What we found.**
 - SportPesa's Mega Jackpot Pro widget lets a slip cover **any 13 to 17** of the 17 games. The page code validates `selectedEvents` with at least 13 and offers only open (not yet started) games.
 - Each count is its own category, with its own jackpot and bonus ladder. The archive feed confirms separate prizes and winner counts for 13/13, 14/14, 15/15, 16/16 and 17/17.
-- The stake is the same KSh 99. The user's 18 Oct slip was a 15-game slip placed after two games had finished.
+- **Not verified:** that every category costs the same KSh 99 (the page code doesn't show it), and that the user's 18 Oct slip was accepted as a 15-game slip. The code's quick pick takes n random open games, which supports choosing a subset; check the bet slip before relying on it. Corrected 6 Nov 2026.
 
 | Category | Bonus from | Median pot (last 60 cards) | Median payout of the lowest bonus tier |
 |---|---|---|---|
@@ -36,6 +36,7 @@
 **Why 15 wins.** Dropping the two closest coin flips removes the hardest games, and the bonus starts at 10 of 15 (67%) instead of 12 of 17 (71%). 13 and 14 games drop more games but their bonus bar is relatively higher (10 of 13 is 77%).
 
 **Limits.**
+- Five categories were compared and the best was highlighted, so its lead is flattered.
 - Three wins is a small sample. One of them, KSh 5,635 for 11/15, is most of the 15-game total, so this is no proof of profit.
 - The lowest 15/15 tier pays less than 12/17 when it pays, because more tickets win it.
 - The direction matches the probability maths on every card checked. That is why we use it, not as a promise of returns.

@@ -322,14 +322,14 @@ Results: A D H A A A D A H H A A A (2 draws).
 
 **What worked and what didn't:**
 - **Draws:** 2 of 77 draw picks were right. They sat on games 5, 6, 11 and 12, which all ended in away wins; the real draws (games 2, 7) were priced at 26-27%.
-- **News-backed side switches:** 3 for 3 (UCD after Wexford's bans, Trelleborg with Ruuska back, Nancy on late money).
+- **Side switches on the played slips:** UCD, Trelleborg and Nancy were right, but this is a selective count. Nancy was late money, not news, and Burnley and Horsens, news-backed on unplayed sets, lost. Corrected 6 Nov 2026.
 - **Late favourite flips:** G1 to Koge lost, G4 to Lunds lost, G5 to Nancy won. R22 stays: it rests on 47,762 matches, and on 316 SportPesa archive flips the closing favourite won 35.1% against 32.9%. One week doesn't overturn it.
 
 **New ledger table** (`change_types`): side switches were right 37% against 41% for the favourite on the same games (46 calls); draw picks 25% against 39% (36 calls). The odds were roughly right about both.
 
 **Lesson:**
 - Forced draws are the main cost of the user's draw rules.
-- News-backed side switches on near-even games are nearly free.
+- All side switches together cost little (37% v 41%), but only 1 is tagged as news-backed, so nothing is known yet about news-backed ones.
 - Within the user's rules: the minimum number of draws, on the cheapest-draw games, and changes made through dated news facts.
 
 ## Full factor list (as supplied)

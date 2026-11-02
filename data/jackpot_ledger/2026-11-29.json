@@ -1,0 +1,1195 @@
+{
+ "slate_id": "2026-11-29",
+ "product": "SportPesa Mega Jackpot Pro card 210",
+ "card_id": "c93d9173-77b6-4cbb-b8c7-e85c222b15b0",
+ "staked_ksh": null,
+ "won_ksh": null,
+ "notes": "Card 210 (Sun 29 Nov 2026), pasted by the user Fri 27 Nov 15:50 EAT and confirmed from the jackpots/active feed. odds = SportPesa card prices (not used for picks). User: maximum research, cover all corners. | Fri 27 Nov 17:00 EAT build: consensus of Odibets, Paripesa (all 17), Stake (16 games; not G3), bet365 + 888sport (G3, G10, G11); news adjustments G5, G12, G16 (data/jackpot_research/2026-11-29/adjustments.json); R23 tilt; 15/15 drops G13, G14. Re-run src.card_builder on Sunday-morning prices before placing (card 208: Saturday prices beat Thursday's, 8/5/9 v 6/6/5). | User asked (Fri 27 Nov) for a 13/13 slip: slip_13of13 leaves out G5, G11, G13, G14; draws on G3, G4, G15.",
+ "games": [
+  {
+   "n": 1,
+   "sr_id": "sr:match:71945442",
+   "kickoff": "2026-11-29 14:30",
+   "league": "Italy Serie A",
+   "home": "Udinese Calcio",
+   "away": "ACF Fiorentina",
+   "odds": [
+    3.1,
+    3.5,
+    2.3
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     3.1,
+     3.6,
+     2.32
+    ],
+    "Paripesa (1xBet engine)": [
+     3.15,
+     3.81,
+     2.296
+    ],
+    "Stake.com": [
+     3.05,
+     3.55,
+     2.14
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     1.787,
+     2.194
+    ]
+   },
+   "p_under25": 0.445,
+   "probs_book_odds_2026-11-27": [
+    0.2963,
+    0.2713,
+    0.4324
+   ],
+   "profile": "Serie A; Fiorentina 16th 9 pts, Udinese 19th 6; Udinese lost 5 home games running; Fiorentina 2+ conceded in 7 straight, Viery out; Udinese won 3-0 in March",
+   "score": "1:0",
+   "result": "H"
+  },
+  {
+   "n": 2,
+   "sr_id": "sr:match:72366484",
+   "kickoff": "2026-11-29 15:30",
+   "league": "Belgium Pro League",
+   "home": "St. Truidense VV",
+   "away": "KRC Genk",
+   "odds": [
+    2.43,
+    3.75,
+    2.7
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.39,
+     3.65,
+     2.65
+    ],
+    "Paripesa (1xBet engine)": [
+     2.404,
+     3.675,
+     2.784
+    ],
+    "Stake.com": [
+     2.32,
+     3.7,
+     2.65
+    ]
+   },
+   "p_under25": 0.38,
+   "probs_book_odds_2026-11-27": [
+    0.402,
+    0.2641,
+    0.334
+   ],
+   "adjustment": {
+    "points": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "reason": "watch",
+    "fact": "Genk Smets 2-match ban appeal ruling pending; no adjustment until known"
+   },
+   "profile": "Pro League; STVV 11th 12 pts played in Split Thu (2.7 days' rest), Shinkawa suspended, no win in 6 v Genk; Genk 6th, new coach Simons; artificial pitch, no away fans",
+   "score": "3:3",
+   "result": "D"
+  },
+  {
+   "n": 3,
+   "sr_id": "sr:match:72735932",
+   "kickoff": "2026-11-29 16:00",
+   "league": "Turkey 1. Lig",
+   "home": "Antalyaspor",
+   "away": "Fatih Karagumruk Istanbul",
+   "odds": [
+    2.28,
+    3.15,
+    2.85
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.32,
+     3.25,
+     2.85
+    ],
+    "Paripesa (1xBet engine)": [
+     2.33,
+     3.14,
+     2.788
+    ],
+    "bet365 (OddsPortal)": [
+     2.3,
+     3.2,
+     2.7
+    ],
+    "888sport (OddsPortal)": [
+     2.45,
+     3.0,
+     2.8
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     1.88,
+     1.79
+    ]
+   },
+   "p_under25": 0.508,
+   "probs_book_odds_2026-11-27": [
+    0.3911,
+    0.2974,
+    0.3115
+   ],
+   "profile": "1. Lig; both relegated last season, 20 pts each, 4 off play-offs; Antalyaspor unpaid all season, 3 players to FIFA (antalyam 25 Nov); home W2 D1 L5; ref Erdemir",
+   "score": "3:0",
+   "result": "H"
+  },
+  {
+   "n": 4,
+   "sr_id": "sr:match:73093178",
+   "kickoff": "2026-11-29 17:00",
+   "league": "Italy Serie B",
+   "home": "FC Sudtirol Bolzano",
+   "away": "Mantova 1911",
+   "odds": [
+    2.85,
+    3.05,
+    2.44
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.85,
+     3.2,
+     2.46
+    ],
+    "Paripesa (1xBet engine)": [
+     2.863,
+     3.28,
+     2.41
+    ],
+    "Stake.com": [
+     2.75,
+     3.15,
+     2.39
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     1.78,
+     1.97
+    ]
+   },
+   "p_under25": 0.476,
+   "probs_book_odds_2026-11-27": [
+    0.3142,
+    0.2978,
+    0.388
+   ],
+   "profile": "Serie B; Mantova 4th, Sudtirol 9th one point outside play-offs; Sudtirol unbeaten at home; Mantova without Trimboli (susp), Meroni, Vesentini; coach Possanzini v his old club",
+   "score": "0:2",
+   "result": "A"
+  },
+  {
+   "n": 5,
+   "sr_id": "sr:match:72221420",
+   "kickoff": "2026-11-29 17:05",
+   "league": "England Premier League",
+   "home": "Fulham FC",
+   "away": "AFC Bournemouth",
+   "odds": [
+    2.85,
+    3.5,
+    2.49
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.9,
+     3.55,
+     2.47
+    ],
+    "Paripesa (1xBet engine)": [
+     2.764,
+     3.695,
+     2.61
+    ],
+    "Stake.com": [
+     2.8,
+     3.45,
+     2.33
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     1.845,
+     2.113
+    ]
+   },
+   "p_under25": 0.462,
+   "probs_book_odds_2026-11-27": [
+    0.3312,
+    0.2837,
+    0.3851
+   ],
+   "adjustment": {
+    "points": [
+     0.5,
+     0.5,
+     -1.0
+    ],
+    "reason": "news",
+    "fact": "Bournemouth: Kroupi fever, Gannon-Doak sickness (26-27 Nov) on top of 2.6 days' rest after Thursday in Vigo"
+   },
+   "profile": "Premier League; Fulham 15th 11 pts, Bournemouth 5th 18; Bournemouth in Vigo Thu (2.6 days' rest), Kroupi fever; favourite flipped this week; ref Attwell",
+   "score": "1:2",
+   "result": "A"
+  },
+  {
+   "n": 6,
+   "sr_id": "sr:match:72513334",
+   "kickoff": "2026-11-29 17:30",
+   "league": "Germany Bundesliga",
+   "home": "SC Freiburg",
+   "away": "RB Leipzig",
+   "odds": [
+    2.75,
+    3.8,
+    2.41
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.8,
+     3.85,
+     2.43
+    ],
+    "Paripesa (1xBet engine)": [
+     2.827,
+     3.925,
+     2.457
+    ],
+    "Stake.com": [
+     2.7,
+     3.8,
+     2.23
+    ]
+   },
+   "p_under25": 0.356,
+   "probs_book_odds_2026-11-27": [
+    0.3315,
+    0.2572,
+    0.4112
+   ],
+   "profile": "Bundesliga; 3rd v 4th; Freiburg won 6 straight but played Thu (2.7 days' rest); Leipzig without Lukeba, Ouedraogo; both have DFB-Pokal Wed; ref Brand",
+   "score": "2:2",
+   "result": "D"
+  },
+  {
+   "n": 7,
+   "sr_id": "sr:match:72477642",
+   "kickoff": "2026-11-29 18:15",
+   "league": "Spain LaLiga 2",
+   "home": "RCD Mallorca",
+   "away": "CD Castellon",
+   "odds": [
+    2.25,
+    3.25,
+    3.05
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.27,
+     3.3,
+     3.05
+    ],
+    "Paripesa (1xBet engine)": [
+     2.323,
+     3.345,
+     3.2
+    ],
+    "Stake.com": [
+     2.22,
+     3.3,
+     3.05
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     1.757,
+     2.116
+    ]
+   },
+   "p_under25": 0.461,
+   "probs_book_odds_2026-11-27": [
+    0.4186,
+    0.2919,
+    0.2895
+   ],
+   "profile": "Segunda; Mallorca 6th 24 pts, coach under pressure; Castellon 2nd 33, best away record (W6 D1 L1); Mallorca regain Moreno, Lopez, Cerda",
+   "score": "0:0",
+   "result": "D"
+  },
+  {
+   "n": 8,
+   "sr_id": "sr:match:74379782",
+   "kickoff": "2026-11-29 18:30",
+   "league": "Switzerland Super League",
+   "home": "FC Sion",
+   "away": "Young Boys Bern",
+   "odds": [
+    2.41,
+    3.85,
+    2.48
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.42,
+     3.9,
+     2.5
+    ],
+    "Paripesa (1xBet engine)": [
+     2.4,
+     3.92,
+     2.48
+    ],
+    "Stake.com": [
+     2.35,
+     3.9,
+     2.5
+    ]
+   },
+   "p_under25": 0.288,
+   "probs_book_odds_2026-11-27": [
+    0.3956,
+    0.2464,
+    0.358
+   ],
+   "profile": "Swiss Super League; 3rd v 2nd two points apart; both 8 days' rest; Sion won last two home meetings; YB 2+ goals in 17 straight league games",
+   "score": "0:1",
+   "result": "A"
+  },
+  {
+   "n": 9,
+   "sr_id": "sr:match:72345594",
+   "kickoff": "2026-11-29 19:00",
+   "league": "Austria Bundesliga",
+   "home": "FC Salzburg",
+   "away": "LASK Linz",
+   "odds": [
+    2.26,
+    3.6,
+    2.55
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.35,
+     3.7,
+     2.65
+    ],
+    "Paripesa (1xBet engine)": [
+     2.4,
+     3.64,
+     2.61
+    ],
+    "Stake.com": [
+     2.3,
+     3.7,
+     2.65
+    ]
+   },
+   "p_under25": 0.336,
+   "probs_book_odds_2026-11-27": [
+    0.4014,
+    0.2609,
+    0.3377
+   ],
+   "profile": "Austrian Bundesliga; 2nd v 3rd; Salzburg won every league home game but 6 players out, Schmid out for 2026; LASK in Bodo Tue, Andrade out; -3C fog; price drifted most on card",
+   "score": "1:1",
+   "result": "D"
+  },
+  {
+   "n": 10,
+   "sr_id": "sr:match:67015492",
+   "kickoff": "2026-11-29 19:00",
+   "league": "Norway Eliteserien",
+   "home": "Sandefjord Fotball",
+   "away": "Tromsoe IL",
+   "odds": [
+    2.43,
+    3.5,
+    2.6
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.44,
+     3.55,
+     2.65
+    ],
+    "Paripesa (1xBet engine)": [
+     2.454,
+     3.655,
+     2.731
+    ],
+    "Stake.com": [
+     2.34,
+     3.5,
+     2.55
+    ],
+    "bet365 (OddsPortal)": [
+     2.4,
+     3.7,
+     2.63
+    ],
+    "888sport (OddsPortal)": [
+     2.45,
+     3.3,
+     2.63
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     1.634,
+     2.298
+    ]
+   },
+   "p_under25": 0.407,
+   "probs_book_odds_2026-11-27": [
+    0.3906,
+    0.2717,
+    0.3377
+   ],
+   "profile": "Eliteserien R28 of 30; Sandefjord 13th, 2 pts above relegation play-off; Tromso 6th; Tromso 1 pt from last 4 away; Innvaer (TIL) suspended; artificial pitch",
+   "score": "2:2",
+   "result": "D"
+  },
+  {
+   "n": 11,
+   "sr_id": "sr:match:67015494",
+   "kickoff": "2026-11-29 19:00",
+   "league": "Norway Eliteserien",
+   "home": "IK Start",
+   "away": "Sarpsborg 08",
+   "odds": [
+    2.48,
+    3.65,
+    2.49
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.49,
+     3.7,
+     2.5
+    ],
+    "Paripesa (1xBet engine)": [
+     2.516,
+     3.795,
+     2.588
+    ],
+    "Stake.com": [
+     2.39,
+     3.65,
+     2.46
+    ],
+    "bet365 (OddsPortal)": [
+     2.5,
+     3.9,
+     2.5
+    ],
+    "888sport (OddsPortal)": [
+     2.4,
+     3.5,
+     2.5
+    ]
+   },
+   "p_under25": 0.367,
+   "probs_book_odds_2026-11-27": [
+    0.3845,
+    0.2598,
+    0.3557
+   ],
+   "profile": "Eliteserien R28; Start 16th must win; Sarpsborg 9th lost 3 in a row; Start keeper ill, Diallo Toure suspended; rain 5C, artificial pitch with undersoil heating",
+   "score": "2:1",
+   "result": "H"
+  },
+  {
+   "n": 12,
+   "sr_id": "sr:match:72036326",
+   "kickoff": "2026-11-29 19:15",
+   "league": "France Ligue 1",
+   "home": "Toulouse FC",
+   "away": "Stade Rennais FC",
+   "odds": [
+    2.6,
+    3.55,
+    2.65
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.6,
+     3.6,
+     2.7
+    ],
+    "Paripesa (1xBet engine)": [
+     2.67,
+     3.735,
+     2.68
+    ],
+    "Stake.com": [
+     2.38,
+     3.55,
+     2.65
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     1.703,
+     2.335
+    ]
+   },
+   "p_under25": 0.427,
+   "probs_book_odds_2026-11-27": [
+    0.3925,
+    0.2784,
+    0.3291
+   ],
+   "adjustment": {
+    "points": [
+     1.0,
+     0.5,
+     -1.5
+    ],
+    "reason": "news",
+    "fact": "Rennes: Foot Mercato 27 Nov reports the club decided to push coach Haise out (RMC: not confirmed); Cresswell reportedly ineligible v his loan club Toulouse; 1xBet last moved 27 Nov 10:02, before the report"
+   },
+   "profile": "Ligue 1; Rennes 5 without a win, lost at NEC Thu, coach Haise reportedly being pushed out (Foot Mercato 27 Nov), Thomasson suspended; ref Paradis; high-risk match",
+   "score": "3:2",
+   "result": "H"
+  },
+  {
+   "n": 13,
+   "sr_id": "sr:match:73093176",
+   "kickoff": "2026-11-29 19:15",
+   "league": "Italy Serie B",
+   "home": "Sampdoria Genoa",
+   "away": "US Cremonese",
+   "odds": [
+    2.65,
+    3.0,
+    2.65
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.7,
+     3.1,
+     2.7
+    ],
+    "Paripesa (1xBet engine)": [
+     2.66,
+     3.2,
+     2.59
+    ],
+    "Stake.com": [
+     2.6,
+     3.0,
+     2.6
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     1.99,
+     1.76
+    ]
+   },
+   "p_under25": 0.539,
+   "probs_book_odds_2026-11-27": [
+    0.3342,
+    0.3086,
+    0.3572
+   ],
+   "profile": "Serie B; mid-table; Sampdoria 4 straight wins under D'Angelo but xG 4.3 v 6.5; Henderson suspended, 7 injured; Cremonese have Coppa Italia 3 days later",
+   "score": "1:2",
+   "result": "A"
+  },
+  {
+   "n": 14,
+   "sr_id": "sr:match:72278552",
+   "kickoff": "2026-11-29 19:30",
+   "league": "Slovenia PrvaLiga",
+   "home": "FC Koper",
+   "away": "NK Celje",
+   "odds": [
+    2.55,
+    3.35,
+    2.34
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.65,
+     3.4,
+     2.4
+    ],
+    "Paripesa (1xBet engine)": [
+     2.48,
+     3.3,
+     2.43
+    ],
+    "Stake.com": [
+     2.6,
+     3.4,
+     2.38
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     1.62,
+     2.11
+    ]
+   },
+   "p_under25": 0.43,
+   "probs_book_odds_2026-11-27": [
+    0.3378,
+    0.2787,
+    0.3835
+   ],
+   "profile": "PrvaLiga; Koper leaders by 5; Celje champions, game in hand, drew 0-0 in Budapest Thu (2.8 days' rest); highest P(under) on card .43",
+   "score": "1:1",
+   "result": "D"
+  },
+  {
+   "n": 15,
+   "sr_id": "sr:match:72478728",
+   "kickoff": "2026-11-29 20:30",
+   "league": "Spain LaLiga",
+   "home": "RC Celta de Vigo",
+   "away": "Villarreal CF",
+   "odds": [
+    2.8,
+    3.5,
+    2.55
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.8,
+     3.55,
+     2.55
+    ],
+    "Paripesa (1xBet engine)": [
+     2.825,
+     3.635,
+     2.589
+    ],
+    "Stake.com": [
+     2.75,
+     3.5,
+     2.34
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     1.836,
+     2.125
+    ]
+   },
+   "p_under25": 0.458,
+   "probs_book_odds_2026-11-27": [
+    0.3297,
+    0.2788,
+    0.3915
+   ],
+   "profile": "LaLiga; Celta 14th 13 pts lost to Bournemouth Thu, Lago suspended; Villarreal 10th won at Slavia Wed, coach to rotate, Navarro suspended",
+   "score": "1:2",
+   "result": "A"
+  },
+  {
+   "n": 16,
+   "sr_id": "sr:match:72513328",
+   "kickoff": "2026-11-29 21:30",
+   "league": "Germany Bundesliga",
+   "home": "Borussia Dortmund",
+   "away": "Bayer Leverkusen",
+   "odds": [
+    2.15,
+    3.95,
+    3.1
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.18,
+     4.0,
+     3.15
+    ],
+    "Paripesa (1xBet engine)": [
+     2.189,
+     4.09,
+     3.185
+    ],
+    "Stake.com": [
+     2.01,
+     3.9,
+     3.05
+    ]
+   },
+   "p_under25": 0.356,
+   "probs_book_odds_2026-11-27": [
+    0.468,
+    0.2479,
+    0.2841
+   ],
+   "adjustment": {
+    "points": [
+     1.0,
+     0.0,
+     -1.0
+    ],
+    "reason": "news",
+    "fact": "Dortmund: Guirassy trained Friday, 'an option' (27 Nov); 1xBet unchanged since 22 Nov, before both teams' midweek games"
+   },
+   "profile": "Bundesliga; Dortmund 1st unbeaten v Leverkusen 5th; Guirassy an option; Leverkusen in Zagreb Thu; Leverkusen won last 3 visits; ref Schlager; rain",
+   "score": "1:2",
+   "result": "A"
+  },
+  {
+   "n": 17,
+   "sr_id": "sr:match:72036320",
+   "kickoff": "2026-11-29 22:45",
+   "league": "France Ligue 1",
+   "home": "Olympique Lyon",
+   "away": "AS Monaco",
+   "odds": [
+    2.39,
+    3.4,
+    3.05
+   ],
+   "book_odds_2026-11-27": {
+    "Odibets": [
+     2.44,
+     3.4,
+     3.05
+    ],
+    "Paripesa (1xBet engine)": [
+     2.413,
+     3.59,
+     3.1
+    ],
+    "Stake.com": [
+     2.24,
+     3.35,
+     3.0
+    ]
+   },
+   "ou25_2026-11-27": {
+    "Paripesa": [
+     2.012,
+     1.929
+    ]
+   },
+   "p_under25": 0.508,
+   "probs_book_odds_2026-11-27": [
+    0.4116,
+    0.2874,
+    0.301
+   ],
+   "profile": "Ligue 1; Lyon 4th unbeaten at home (W4 D1, 12-3) under new coach Vicens; Monaco 6 league games without a win, Coulibaly suspended; both played Thu; ref Brisard",
+   "score": "1:3",
+   "result": "A"
+  }
+ ],
+ "tipsters": [
+  {
+   "name": "Forebet",
+   "picks": "A A A D A A A A H H A H A D D H H",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://www.forebet.com/en/football-predictions/predictions-1x2/2026-11-29"
+  },
+  {
+   "name": "PredictZ",
+   "picks": "A H A A A H D D H H A H D - D H H",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://www.predictz.com/predictions/20261129/ + league pages"
+  },
+  {
+   "name": "WinDrawWin",
+   "picks": "D A A A A H A A D D D H H H A H H",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://www.windrawwin.com/tips/<league>/"
+  },
+  {
+   "name": "Statarea",
+   "picks": "A - A DA DA HA A HA - D DA D A DA DA H HD",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://www.statarea.com/predictions/date/2026-11-29/competition"
+  },
+  {
+   "name": "Supatips/Freewinningtips/100tip (one feed)",
+   "picks": "A H H H A A A A H A H A H H A A H",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://www.100tip.com/sportpesa-mega-jackpot-predictions"
+  },
+  {
+   "name": "Sokapedia/Betnumbers (one feed)",
+   "picks": "- A - A - - - - - - - - A H - - -",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://sokapedia.com/jackpots/sportpesa-mega-jackpot-predictions",
+   "note": "13 games show a placeholder 'X / 1X / N/A'; only the 4 real picks are counted"
+  },
+  {
+   "name": "PitchPredictions",
+   "picks": "A A H D D H H H H D H D A H D H H",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://www.pitchpredictions.com/jackpot-predictions/sportpesa-mega-jackpot-predictions"
+  },
+  {
+   "name": "Twiga",
+   "picks": "D H H D D A H A H D A D A A A H D",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://twiga.ke/sportpesa-mega-jackpot-prediction/"
+  },
+  {
+   "name": "TipsQuant",
+   "picks": "A H H H A A H H H H A H A A H H H",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://tipsquant.com/sportpesa-mega-jackpot-prediction/"
+  },
+  {
+   "name": "GoalVertex",
+   "picks": "A A H D D H H H H D H D A H D H -",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://www.goalvertex.com/sportpesa-mega-jackpot-prediction"
+  },
+  {
+   "name": "SportpesaJackpot.com",
+   "picks": "A H H D D A H A A D A D D D A H H",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://www.sportpesajackpot.com/articles/mega-jackpot-pro-preview-and-1x2-picks-for-29-november-2026-12b9d201/"
+  },
+  {
+   "name": "UwezoTips",
+   "picks": "A HD H D HD A H HD H D D HD HD A A H H",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://www.uwezotips.co.ke/sportpesa-mega-jackpot-pro-predictions-17-games-nov-29-2026/"
+  },
+  {
+   "name": "TaifaTips",
+   "picks": "A A A DA DA A A H H H H H DA H HD H H",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://taifatips.com/2026/11/29th-november-sportpesa-megajackpot-pro-predictions/"
+  },
+  {
+   "name": "JackpotPrediction.co.ke",
+   "picks": "A H H H A H H H H H A H A H H H H",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://jackpotprediction.co.ke/jackpot-predictions/sportpesa-megajackpot-prediction/"
+  },
+  {
+   "name": "Betzena",
+   "picks": "D H D D A A A A D D D A D H A A D",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://www.betzena.com/jackpot-kenya-mega"
+  },
+  {
+   "name": "Soka360 (free part)",
+   "picks": "A DA A HD DA A DA - - - - - - - - - -",
+   "captured": "2026-11-27 ~19:30-20:30 EAT",
+   "url": "https://soka360.com/predictions/sportpesa-mega-jackpot-predictions"
+  }
+ ],
+ "slips": [
+  {
+   "name": "S1",
+   "category": "15/15",
+   "style": "15of15 fav+3 cheapest draws",
+   "picks": "A H D D D A H H H H H H - - A H H",
+   "played": null,
+   "reasons": {
+    "3": "draw-rule",
+    "4": "draw-rule",
+    "5": "draw-rule"
+   },
+   "reason_text": {
+    "3": "draw-rule: 2nd-cheapest draw (9.4 pts); both relegated last season, level on 20 pts with nothing above them; Antalyaspor unpaid all season, home W2 D1 L5 (antalyam 25 Nov); P(under) .51",
+    "4": "draw-rule: cheapest draw among kept games (9.0 pts); Sudtirol unbeaten at home, 3 conceded in 7 (BetExplorer table 27 Nov); Mantova captain Trimboli suspended (Lega B, 26 Nov); P(under) .48",
+    "5": "draw-rule: 3rd-cheapest draw (10.1 pts); favourite flipped this week; Bournemouth 2.6 days' rest after Vigo, Kroupi fever (26-27 Nov); Fulham 15th need points",
+    "_draw_cost": "P(>=10/15) 2.526% v favourites 3.65%; set of 3 5.618%"
+   },
+   "changes_from_S1": [],
+   "correct": 3
+  },
+  {
+   "name": "S2",
+   "category": "15/15",
+   "style": "15of15 partner(optimiser, S1 fixed, max 3 changes)",
+   "picks": "A H D D A A H H H H A H - - D H H",
+   "played": null,
+   "reasons": {
+    "3": "draw-rule",
+    "4": "draw-rule",
+    "11": "coverage",
+    "15": "coverage"
+   },
+   "reason_text": {
+    "3": "draw-rule: 2nd-cheapest draw (9.4 pts); both relegated last season, level on 20 pts with nothing above them; Antalyaspor unpaid all season, home W2 D1 L5 (antalyam 25 Nov); P(under) .51",
+    "4": "draw-rule: cheapest draw among kept games (9.0 pts); Sudtirol unbeaten at home, 3 conceded in 7 (BetExplorer table 27 Nov); Mantova captain Trimboli suspended (Lega B, 26 Nov); P(under) .48",
+    "11": "coverage: near-even (gap 2.9); Start's first-choice keeper Sjoeng ill (FVN 25 Nov); Start suspended Diallo Toure",
+    "15": "coverage: Villarreal coach said he will rotate and use reserve-team players (pre-match presser 27 Nov); Celta 3 days' rest after Thursday's Europa game",
+    "_draw_cost": "P(>=10/15) 2.35% v favourites 3.65%; set of 3 5.618%"
+   },
+   "changes_from_S1": [
+    5,
+    11,
+    15
+   ],
+   "correct": 2
+  },
+  {
+   "name": "S3",
+   "category": "15/15",
+   "style": "15of15 partner(optimiser, S1 fixed, max 3 changes)",
+   "picks": "A H H D D A H A H H H D - - A H H",
+   "played": null,
+   "reasons": {
+    "4": "draw-rule",
+    "5": "draw-rule",
+    "8": "coverage",
+    "12": "coverage"
+   },
+   "reason_text": {
+    "4": "draw-rule: cheapest draw among kept games (9.0 pts); Sudtirol unbeaten at home, 3 conceded in 7 (BetExplorer table 27 Nov); Mantova captain Trimboli suspended (Lega B, 26 Nov); P(under) .48",
+    "5": "draw-rule: 3rd-cheapest draw (10.1 pts); favourite flipped this week; Bournemouth 2.6 days' rest after Vigo, Kroupi fever (26-27 Nov); Fulham 15th need points",
+    "8": "coverage: near-even (gap 3.8); 2nd v 3rd two points apart; YB scored 2+ in 17 straight league games (nau.ch 25 Nov)",
+    "12": "coverage: Rennes coach Haise reportedly being pushed out (Foot Mercato 27 Nov, not confirmed), Thomasson suspended, Cresswell ineligible; draw 28%",
+    "_draw_cost": "P(>=10/15) 2.264% v favourites 3.65%; set of 3 5.618%"
+   },
+   "changes_from_S1": [
+    3,
+    8,
+    12
+   ],
+   "correct": 4
+  }
+ ],
+ "build_book_odds_2026-11-27": {
+  "picks": [
+   "A H D D D A H H H H H H - - A H H",
+   "A H D D A A H H H H A H - - D H H",
+   "A H H D D A H A H H H D - - A H H"
+  ],
+  "per_slip": {
+   "S1": {
+    "expected": 5.78,
+    "P>=10": 2.526,
+    "P>=11": 0.635,
+    "P>=12": 0.132,
+    "all_correct": "1 in 1,883,794"
+   },
+   "S2": {
+    "expected": 5.74,
+    "P>=10": 2.35,
+    "P>=11": 0.604,
+    "P>=12": 0.109,
+    "all_correct": "1 in 2,107,478"
+   },
+   "S3": {
+    "expected": 5.72,
+    "P>=10": 2.264,
+    "P>=11": 0.593,
+    "P>=12": 0.11,
+    "all_correct": "1 in 2,231,847"
+   },
+   "favourites": {
+    "expected": 6.06,
+    "P>=10": 3.65,
+    "P>=11": 1.004,
+    "P>=12": 0.208,
+    "all_correct": "1 in 810,267"
+   }
+  },
+  "set": {
+   "P_any>=10": 5.618,
+   "P_any>=11": 1.578,
+   "P_any>=12": 0.324
+  },
+  "value_ratio_S1_vs_fav": 3.13,
+  "left_out": [
+   13,
+   14
+  ],
+  "draw_games": [
+   4,
+   3,
+   5
+  ]
+ },
+ "chances": {
+  "per_slip": {
+   "S1": {
+    "expected": 5.78,
+    "P>=10": 2.526,
+    "P>=11": 0.635,
+    "P>=12": 0.132,
+    "all_correct": "1 in 1,883,794"
+   },
+   "S2": {
+    "expected": 5.74,
+    "P>=10": 2.35,
+    "P>=11": 0.604,
+    "P>=12": 0.109,
+    "all_correct": "1 in 2,107,478"
+   },
+   "S3": {
+    "expected": 5.72,
+    "P>=10": 2.264,
+    "P>=11": 0.593,
+    "P>=12": 0.11,
+    "all_correct": "1 in 2,231,847"
+   },
+   "favourites": {
+    "expected": 6.06,
+    "P>=10": 3.65,
+    "P>=11": 1.004,
+    "P>=12": 0.208,
+    "all_correct": "1 in 810,267"
+   }
+  },
+  "set": {
+   "P_any>=10": 5.618,
+   "P_any>=11": 1.578,
+   "P_any>=12": 0.324
+  },
+  "par_random_15": 5.0,
+  "value_ratio_S1_vs_fav": 3.13,
+  "expected_best_of_3": 6.71,
+  "draw_cost_vs_free_optimiser": {
+   "free_optimiser_P_any>=10": 7.76,
+   "these_slips_P_any>=10": 5.618,
+   "note": "cost of the user's 3-5 draws per slip; pool backtest: wins with draws are shared less (exploratory)"
+  }
+ },
+ "tipsters_note": "16 independent free sources collected 27 Nov evening (data/jackpot_research/2026-11-29/site_predictions.json); copy-paste feeds counted once (Supatips=Freewinningtips=100tip; Sokapedia=Betnumbers). Excluded: PesaOdds and Bettingtips.co.ke (doubles only, sell paid tips), Betsassured (certificate error), Betora (wrong card), Soka360 games 8-17 (paywalled). Used for slip_13of13_sites at the user's request.",
+ "slip_13of13": {
+  "name": "S13",
+  "category": "13/13",
+  "style": "13of13 fav+3 cheapest draws",
+  "picks": "A H D D - A H H H H - H - - D H H",
+  "played": null,
+  "left_out": [
+   5,
+   11,
+   13,
+   14
+  ],
+  "draw_games": [
+   4,
+   3,
+   15
+  ],
+  "chances": {
+   "S1": {
+    "expected": 5.0,
+    "P>=10": 0.53,
+    "P>=11": 0.082,
+    "P>=12": 0.008,
+    "all_correct": "1 in 288,665"
+   },
+   "favourites": {
+    "expected": 5.29,
+    "P>=10": 0.899,
+    "P>=11": 0.156,
+    "P>=12": 0.017,
+    "all_correct": "1 in 119,980"
+   }
+  },
+  "value_ratio_vs_fav": 3.21,
+  "reasons": {
+   "3": "draw-rule",
+   "4": "draw-rule",
+   "15": "draw-rule"
+  },
+  "reason_text": {
+   "3": "draw-rule: 2nd-cheapest draw (9.4 pts); both relegated last season, level on 20 pts with nothing above them; Antalyaspor unpaid all season, home W2 D1 L5 (antalyam 25 Nov); P(under) .51",
+   "4": "draw-rule: cheapest draw among kept games (9.0 pts); Sudtirol unbeaten at home, 3 conceded in 7 (BetExplorer table 27 Nov); Mantova captain Trimboli suspended (Lega B, 26 Nov); P(under) .48",
+   "15": "draw-rule: 3rd-cheapest draw among the 13 kept games (11.3 pts); Celta 14th need points at home; Villarreal coach to rotate (presser 27 Nov); P(under) .46"
+  },
+  "pots_card208_ref": {
+   "13/13": 21302385,
+   "15/15": 40615958
+  },
+  "correct": 1
+ },
+ "slip_13of13_sites": {
+  "built": "2026-11-27 ~20:45 EAT",
+  "request": "user: 'produce the jackpot 13 sole based on what sites say'",
+  "method": "each game's pick = the outcome with most site votes (single pick 1 vote, double chance 0.5 each); leave out the 4 games where the sites are most split (smallest gap between top two vote shares: G7 3 pts, G8 4, G2 7, G12 7); third draw added on G5 (highest site draw vote among kept games, 6 of 15) to meet the user's 3-5 draws rule",
+  "picks": "A - H D D A - - H D A - A H A H H",
+  "left_out": [
+   2,
+   7,
+   8,
+   12
+  ],
+  "draws": [
+   4,
+   5,
+   10
+  ],
+  "changes_from_market_favourite": [
+   4,
+   5,
+   10,
+   11,
+   14
+  ],
+  "reasons": {
+   "4": "tipster",
+   "5": "draw-rule",
+   "10": "tipster",
+   "11": "tipster",
+   "14": "tipster"
+  },
+  "reason_text": {
+   "4": "Sites 8.5 of 16 votes for the draw (Forebet 42% draw, PitchPredictions, Twiga, GoalVertex, SportpesaJackpot.com, UwezoTips, Betzena); market favourite Mantova 39%",
+   "5": "Sites split Bournemouth 8.5 v draw 6.0 of 15; draw added as the third draw (user rule 3-5) because it has the most draw votes of the kept games; market 33/28/39",
+   "10": "Sites 8 of 14 votes for the draw (WinDrawWin, Statarea, PitchPredictions, Twiga, GoalVertex, SportpesaJackpot.com, UwezoTips, Betzena); market favourite Sandefjord 39%",
+   "11": "Sites 6.5 of 14 for Sarpsborg (Forebet, PredictZ, Twiga, TipsQuant, SportpesaJackpot.com, JackpotPrediction.co.ke); market favourite Start 38 v 36",
+   "14": "Sites 8 of 14 for Koper (WinDrawWin, Supatips feed, Sokapedia, PitchPredictions, GoalVertex, TaifaTips, JackpotPrediction.co.ke, Betzena); market favourite Celje 38 v 34"
+  },
+  "chances_vs_market_probs_book_odds_2026-11-27": {
+   "sites_slip": {
+    "expected": 4.81,
+    "P>=10/13": 0.38,
+    "P>=11": 0.056,
+    "P>=12": 0.005,
+    "all_correct": "1 in 482,186"
+   },
+   "pure_site_majority_no_draw_rule (G5 Bournemouth, 2 draws)": {
+    "expected": 4.91,
+    "P>=10/13": 0.461,
+    "all_correct": "1 in 355,222"
+   },
+   "market_favourites_same_13": {
+    "expected": 5.2,
+    "P>=10/13": 0.767,
+    "all_correct": "1 in 154,537"
+   },
+   "model_slip_13of13": {
+    "expected": 5.0,
+    "P>=10/13": 0.53,
+    "all_correct": "1 in 288,636"
+   }
+  },
+  "note": "User-requested; outside the house method (5 changes from the market favourite, house limit 3; method-auditor not run because it would fail on that rule by design). Ledger record of single-pick sites v favourites on the same slates (10 records, Oct 2026): sites ~42% right, favourites ~45%.",
+  "correct": 4
+ },
+ "results_source": "user paste 1 Dec 2026; matches SportPesa history API card 210 (Finished)",
+ "pots_card210": {
+  "17/17": 140416699.55,
+  "16/16": 136534881.18,
+  "15/15": 41108241.49,
+  "14/14": 37255894.83,
+  "13/13": 21968462.79
+ },
+ "sunday_refresh": "did not run (no book_odds_2026-11-29 in file); Friday slips stand",
+ "result_note": "Results H D H A A D D A D D H H A D A A A (6 draws). Scores: S1 3/15, S2 2/15, S3 4/15; 13/13 model 1/13; 13/13 sites 4/13. Market favourites 7/17 (par 6.8), 6/15 on the 15/15 games, 4/13 on the model-13 games, 6/13 on the sites-13 games; SportPesa-card favourites 6/17. Every draw-rule pick lost and each replaced a favourite that won: G3 Antalyaspor 3-0, G4 Mantova 0-2, G5 Bournemouth 2-1, G15 Villarreal 2-1; also S3 G12 draw (Toulouse 3-2) and S2 G11 Sarpsborg (Start 2-1). Only right change: S3 G8 Young Boys. The 6 draws came on games priced 26-29% for the draw (2, 6, 7, 9, 10, 14), none of the cheapest-draw games. The four clearest favourites (Dortmund 47, Fiorentina 43, Mallorca 42, Lyon 41) all failed (about 1 in 10). Sites: WinDrawWin 7/17 and Statarea 7/15 (8 doubles) best; single-pick sites averaged about 5/17; none near 10. Ledger after this card: draw-rule calls 7/21 right v favourite 8/21 (was ahead 7 v 5 after 18); all draw changes 27% v favourite 43% (63 calls); our slips averaged 6.1 correct v favourites 7.1 over 10 slates."
+}

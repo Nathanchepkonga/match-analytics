@@ -1,0 +1,38 @@
+# Games 1-4 research, captured Thu 12 Nov 2026 ~15:45 EAT (BetExplorer, OddsPortal feed; Stake/1xBet only; 22Bet/Megapari share 1xBet feed)
+## Odds (1X2 | O2.5/U2.5 | P(under) margin-removed)
+1 Eq Guinea v Zimbabwe (BetExplorer lists 19:00): 1xBet 2.48/3.04/2.89 | Stake 2.48/2.90/2.90 | 1xBet O2.46 U1.50 -> 0.621 | Stake O2.42 U1.48 -> 0.620
+2 Madagascar v Guinea-Bissau: 1xBet 3.28/3.10/2.21 | Stake 3.05/3.05/2.31 | 1xBet O2.38 U1.53 -> 0.609 | Stake O2.28 U1.53 -> 0.598
+3 Armenia v Cyprus: 1xBet 3.00/3.02/2.73 | Stake 2.75/3.10/2.48 | 1xBet O2.35 U1.65 -> 0.588 | Stake O2.23 U1.56 -> 0.588
+4 Lithuania v Suriname (20:00): 1xBet 3.00/3.24/2.64 | Stake 2.75/3.05/2.45 | 1xBet O2.53 U1.60 -> 0.613 | Stake O2.30 U1.50 -> 0.605
+(Opening prices not available on BetExplorer page.)
+
+## 1 Equatorial Guinea v Zimbabwe - AFCON 2027 qualifier, Group E MD3 (competitive)
+- Venue: NEUTRAL, Stade Ahmadou Ahidjo, Yaounde, Cameroon (Soccer24 10 Nov: EG FA asked for Bata, ZIFA refused consent, CAF kept Yaounde). So EG have no home advantage. KO 16:00 GMT = 19:00 EAT (africasoccer, BetExplorer). Return 16 Nov Harare 15:00. [priced]
+- Group E after MD2 (sportnewsafrica 12 Nov): DR Congo 6, Zimbabwe 3 (GD 0), EG 3 (GD -1), Sierra Leone 0. Both need points; format (how many qualify) not found on page.
+- EG: coach Vincenzo Alberto Annese. GK Jesus Owono ABSENT, asked not to be called after 2 Nov collision with Tenerife striker Jesus de Miguel who died 3 Nov; coach says wants starts at Andorra (Benin Web TV/Africa Top Sports, 7-8 Nov) [priced, 4+ days old]. 26-man squad released 10 Nov: GKs Sapunga, Ondo, Oscar; Nsue not in list. Results: 24 Sep L 0-2 DRC, 28 Sep W 1-0 Sierra Leone (Zuniga 1'). 1 win in last 7 competitive (Sportskeeda 10 Nov).
+- Zimbabwe: coach Ramon Catala. Prince Dube not in squad (asked to be excused, per Herald/iHarare 9 Nov; articles unreadable, 403). Jonah Fabisch OUT injured (trained injury two months ago), replaced by Mongameli Tshuma (Soccer24 8 Nov). Daniel Msendami reported dropped (farpost 6 Nov, not verified). Results: 24 Sep W 3-2 Sierra Leone (from 0-2 down), 28 Sep L 1-2 DRC. Failed to win 8 of last 9 competitive (Sportskeeda). Herald 11-12 Nov: Catala urges "character"; no pay dispute found.
+- H2H: first ever meeting. Referee, weather: not found. Rest: both played 28 Sep, no intervening club-level info; return leg 4 days later.
+- Facts against favourite (market favourite EG 2.48 narrowly vs Zim 2.89-2.90): EG neutral venue, first-choice GK missing, 1 win in 7 comp; Zim win in 24 Sep.
+
+## 2 Madagascar v Guinea-Bissau - AFCON 2027 qualifier, Group L MD3
+- Venue: Stade d'honneur, Meknes, Morocco (Madagascar nominal home, neutral ground; L'Express de Madagascar/AllAfrica 12 Nov). KO 19:00 Madagascar time = 19:00 EAT. Return 17 Nov Bissau, Estadio 24 de Setembro. [priced]
+- Group L: Guinea-Bissau 6 (5-0), Nigeria 3, Tanzania 1 (hosts, already qualified), Madagascar 1 (GD -1). One open spot among Nigeria/G-Bissau/Madagascar. Madagascar must win (no margin per press).
+- Madagascar: coach Corentin Martins. 24 called; defender Jean-Pierre Morgan (FC Fleury) withdrew at last minute, replaced by Bono Rabearivelo; recalled Razafimaro, Berajo, Johan N'Zi (L'Express 12 Nov). Results: 25 Sep L 1-2 Nigeria, 29 Sep D 1-1 Tanzania. Form D-L-L-D-W; won 3 of last 5 home, but this is not at home. FIFA rank 106. Squad arrived Morocco from Mon/Tue (2424.mg 11 Nov).
+- G-Bissau: coach Emiliano Te. Striker Franculino Dju (Trabzonspor, scored in both wins) OUT injured (Pan Africa Football 4 Nov via soccernet.ng 11 Nov); new call-ups Fallou Mendy, Flinto Costa. Results: 25 Sep W 2-0 Tanzania, 29 Sep W 3-0 Nigeria (home). Away: 1 win in last 5 (Sportskeeda 10 Nov). FIFA 124.
+- H2H: first meeting. Two games in 5 days (second in Bissau). Referee/weather not found.
+- Facts against favourite (G-Bissau 2.21-2.31): Dju missing, poor away record, Madagascar must-win with 3 wins in 5 at "home" form, double-header may bring caution.
+
+## 3 Armenia v Cyprus - UEFA Nations League 2026/27, League C Group 2, MD5 (competitive, 4-team group)
+- Vazgen Sargsyan Republican Stadium, Yerevan; KO 21:00 Yerevan = 20:00 EAT (pan.am, 168.am). Temp forecast ~2C (alphanews.live). Referee: Orel Grinfeld (Israel) (alphanews.live). Cyprus flew Tue; ~50 Cypriot fans. [priced]
+- Table: Montenegro 10, Cyprus 7, Armenia 4, Latvia 1. Cyprus: draw secures 2nd = promotion play-off; win keeps first-place hope (host Montenegro 15 Nov). Armenia: cannot top group; only a win keeps play-off hope (UEFA.com 12 Nov). Melikyan says target is win both games, rebuilding young team, expects 8 U23 starters, no 30-year-old (168.am 11 Nov). Mild motivation tilt: Cyprus can settle for a point; Armenia must win.
+- Armenia (coach Yeghishe Melikyan): OUT Spertsyan (Achilles), Muradyan, Julio Bueno, Geragusyan, GK Henri Avagyan; left out for fitness: Erik Simonyan, Kamo Hovhannisyan, Bichakhchyan (pan.am 6 Nov, Sports Mole 10 Nov). Results: 25 Sep W 2-0 Latvia (H), 28 Sep L 2-3 Montenegro (H), 2 Oct L 0-2 Cyprus (A), 5 Oct D 0-0 Montenegro (A). Federation presidential election upcoming (Melikyan says no effect).
+- Cyprus (coach Akis Mantzios): OUT Kakoullis (injury), Pileas SUSPENDED (red card in 2 Oct match vs Armenia); rest fit per coach (alphanews/nomisma 10-11 Nov). Results: 25 Sep L 1-2 Montenegro (A), 28 Sep D 0-0 Latvia (A), 2 Oct W 2-0 Armenia (H), 5 Oct W 2-1 Latvia (H). Expected XI Fabiano, Malekkidis, Laifis, Panagiotou, Konomis, Andreou, Hector, Kastanos, Loizou, Edwards, Pittas (unconfirmed).
+- H2H (BetExplorer): last 6 Armenia 1W 2D 3L; 2 Oct 2026 Cyprus 2-0; 28 Mar 2023 2-2 (Yerevan friendly); 13 Nov 2017 Arm 3-2; older 2000-2007 (old, flag). Armenia have not lost at home to Cyprus but won only 1 of 8 (Sports Mole).
+- Facts against favourite: BetExplorer prices show Stake home 2.75 / away 2.48 (Cyprus favourite on Stake) vs 1xBet 3.00/2.73, Cyprus with 2 absences (Pileas, Kakoullis), 2C cold trip, drawing is enough for them.
+
+## 4 Lithuania v Suriname - International friendly (ROTATION RISK), first ever meeting
+- Darius and Girenas Stadium, Kaunas; KO 19:00 Lithuania = 20:00 EAT (tv3.lt 12 Nov). Tickets via kakava.lt. Suriname then fly to Netherlands for friendly v Eswatini Sun 15 Nov Den Bosch (Suriname Herald 11 Nov); Lithuania play Liechtenstein 16 Nov. [priced]
+- Lithuania: new coach Mindaugas Cepas ("new coaching staff, new phase" per Sirvys, LRT). Only 3 days of preparation; all players fit per Cepas; Nikita Pavlovskij first call-up; Dubickas flew in from South Korea; Sirvys left previous camp early with a concern, now says fine. Results: 30 Sep W 3-0 Andorra (friendly), 29 Mar 2026 L 0-2 Georgia, 26 Mar W 2-0 Moldova (BetExplorer). Cepas expects Suriname 4-3-3/4-2-3-1.
+- Suriname: coach Henk Fraser (Dutch). Squad of 24 with 4 debutants (Balentien, Ogidi Nwankwo, Berger, van Haren) + added Garden, J. Pinas, Boerleider (Suriname Herald 7/11 Nov). First-choice GK Etienne Vaessen NOT in squad; GK Mannou Berger withdrew over passport/nationality issue (1908.nl 11 Nov); Piroe, Becker, Haps listed as returning (Piroe not in the printed list, unconfirmed). Suriname FIFA 128; no 2026 results found on BetExplorer. Friendly tune-up for Gold Cup qualifiers; Fraser uses it to assess new players.
+- Weather, referee: not found. Squawka (403) and Delfi/Kathimerini blocked.
+- Facts against favourite (Lithuania short favourite? 1xBet 3.00 H vs 2.64 A; Stake 2.75 vs 2.45 -> Suriname is the market favourite): Suriname missing first-choice GK and with several debutants, travel to Europe done before the match; Lithuania unbeaten in last two home friendlies listed, but loss 0-2 to Georgia in March.
