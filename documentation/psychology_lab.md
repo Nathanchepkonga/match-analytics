@@ -21,3 +21,18 @@ selection, not mispricing.
 `live_context()` appends each upcoming game to the current season's results and reads its context (rest, stakes,
 streaks). Covers E0, E1, F1, D1, I1, I2, SP1, SP2, B1, T1; other leagues return "league not covered".
 Early in a season stakes saturate near 1.0, so only rest, streaks and dead rubbers are informative then.
+
+## Late news vs the closing price (`src/news_move.py`, run 1 Dec 2026)
+No historical lineup or injury feed exists in the repo or on football-data, so the move from the pre-match price
+(Avg) to the closing price (AvgC) stands in for late news: lineups and injuries land in the last hours.
+53,270 league matches, 2019-2026.
+- Closing beats opening by 35 points of log-loss x10^-4 (1.0026 to 0.9990). Late information is real but small.
+- After a move, the closing price is almost efficient. Moved toward a side by 3 points or more: actual win rate is
+  +1.4 points above the closing price on all games (z = 3.4, n = 12,911) and +1.6 on balanced games (z = 2.6, n = 5,992),
+  positive in 6 of 7 seasons. A mild under-reaction. It is the same size as typical bookmaker margin on average odds,
+  so it is not shown to be tradable. Draws did not move (29.1% actual vs 28.9% priced).
+- Timing blocks use on a jackpot: the card locks before the closing move happens, so the move cannot be used to pick.
+- Ledger check (card-time price vs closing, 60 matched games, 49 on SportPesa's own prices): card-time log-loss 1.051 vs
+  closing 1.056, favourites right 48.3% both. Too few games, and mixed price sources, to conclude anything.
+- Named news adjustments exist for only 2 cards (adjustments.json, about 4 games): too few to test.
+To test lineups and injuries directly we need a dated news feed (confirmed XI, absences) joined to opening prices.
