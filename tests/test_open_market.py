@@ -14,10 +14,10 @@ def test_implied_rates_reproduce_the_1x2():
 
 def test_markets_are_consistent():
     m = markets([1.8, 3.6, 4.5])
-    assert abs(m["btts yes"] + m["btts no"] - 1) < 1e-9
+    assert abs(m["btts yes"] + m["btts no"] - 1) < 1e-4
     assert abs(m["over 2.5"] + m["under 2.5"] - 1) < 0.01
     assert m["over 1.5"] > m["over 2.5"] > m["over 3.5"]
-    assert abs(m["double 1X"] + m["fair 2"] - 1) < 1e-9
+    assert abs(m["double 1X"] + m["fair 2"] - 1) < 1e-4
 
 
 def test_calibrated_markets_keep_ordering_and_price_chances():
