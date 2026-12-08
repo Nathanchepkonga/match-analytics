@@ -36,3 +36,14 @@ No historical lineup or injury feed exists in the repo or on football-data, so t
   closing 1.056, favourites right 48.3% both. Too few games, and mixed price sources, to conclude anything.
 - Named news adjustments exist for only 2 cards (adjustments.json, about 4 games): too few to test.
 To test lineups and injuries directly we need a dated news feed (confirmed XI, absences) joined to opening prices.
+
+## Shot numbers vs the closing price (`src/shot_signals.py`, run 8 Dec 2026)
+Question: when a team's results and shot numbers disagree (for example Napoli 9th with 62% of the shots on target in
+their games, or Granada 3rd with 42%), is the price missing something? 49,641 league matches with shots and closing
+prices, 2019-2026; same GLM-with-price-offset design, trained before July 2023.
+- Shots-on-target share difference: all games, home win z = 5.1 and held-out gain 3.4 x10^-4; away win z = -3.8,
+  gain 2.3. Real but tiny (about 1 point of win chance per standard deviation).
+- Balanced games (favourite at 47% or less, i.e. jackpot games): nothing (z 0.5 and 0.2, held-out gain negative).
+- "Hot or cold" finishing and goalkeeping (goals per shot on target plus save share): nothing anywhere.
+Conclusion: on jackpot-type games the price already follows the shots. A table-vs-price disagreement that matches the
+shot numbers is not a mispricing.
