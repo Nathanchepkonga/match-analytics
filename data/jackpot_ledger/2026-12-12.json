@@ -30,7 +30,7 @@
   {
    "n": 3,
    "kickoff": "2026-12-12 22:00",
-   "league": "France Ligue 1",
+   "league": "France Ligue 2",
    "home": "FC Metz",
    "away": "Stade Reims",
    "odds": [
@@ -90,7 +90,7 @@
   {
    "n": 8,
    "kickoff": "2026-12-13 18:15",
-   "league": "Spain",
+   "league": "Spain LaLiga 2",
    "home": "Granada CF",
    "away": "Girona FC",
    "odds": [
@@ -102,7 +102,7 @@
   {
    "n": 9,
    "kickoff": "2026-12-13 18:15",
-   "league": "Spain",
+   "league": "Spain LaLiga",
    "home": "RC Deportivo de A Coruna",
    "away": "Athletic Bilbao",
    "odds": [
@@ -114,7 +114,7 @@
   {
    "n": 10,
    "kickoff": "2026-12-13 18:30",
-   "league": "Portugal",
+   "league": "Portugal Liga Portugal",
    "home": "Casa Pia Lisbon",
    "away": "Nacional da Madeira",
    "odds": [
@@ -126,7 +126,7 @@
   {
    "n": 11,
    "kickoff": "2026-12-13 19:00",
-   "league": "Norway",
+   "league": "Norway Eliteserien (final round)",
    "home": "Lillestroem SK",
    "away": "Tromsoe IL",
    "odds": [
@@ -150,7 +150,7 @@
   {
    "n": 13,
    "kickoff": "2026-12-13 19:30",
-   "league": "Poland",
+   "league": "Poland Ekstraklasa",
    "home": "GKS Katowice",
    "away": "Wisla Krakow",
    "odds": [
@@ -162,7 +162,7 @@
   {
    "n": 14,
    "kickoff": "2026-12-13 20:30",
-   "league": "Greece",
+   "league": "Greece Super League",
    "home": "PAOK Thessaloniki",
    "away": "Panathinaikos Athens",
    "odds": [
@@ -174,7 +174,7 @@
   {
    "n": 15,
    "kickoff": "2026-12-13 20:30",
-   "league": "Spain",
+   "league": "Spain LaLiga 2",
    "home": "Cordoba CF",
    "away": "CD Castellon",
    "odds": [
@@ -186,7 +186,7 @@
   {
    "n": 16,
    "kickoff": "2026-12-13 21:15",
-   "league": "Belgium",
+   "league": "Belgium Pro League",
    "home": "KAA Gent",
    "away": "St. Truidense VV",
    "odds": [
