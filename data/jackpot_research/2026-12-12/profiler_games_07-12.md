@@ -12,7 +12,7 @@ Captured Tue 8 Dec 2026. DATA ONLY, no picks. Context factors, not predictions (
 
 | # | Match | Competition (confirmed?) | H2H, home view (last 5 in CSV-hist) | Weather | Positions (CSV-live) | Form, league only, newest first (home / away) |
 |---|---|---|---|---|---|---|
-| 7 | Mainz v Freiburg | Bundesliga, 12 played each (WS says matchday 14 from sources, card not confirmed) | W0 D3 L2 (4 of 5 older than 12 months; all Bundesliga) | not found | Mainz 9th/18, 16 pts. Freiburg 4th/18, 24 pts. Home-only: Mainz 16th (4 pts from 6). Away-only: Freiburg 4th (10 pts from 5) | W W L L L / D D W W W |
+| 7 | Mainz v Freiburg | Bundesliga, 12 played each (WS says matchday 14 from sources, card not confirmed) | W0 D3 L2 (all Bundesliga, 2024-26) | not found | Mainz 9th/18, 16 pts. Freiburg 4th/18, 24 pts. Home-only: Mainz 16th (4 pts from 6). Away-only: Freiburg 4th (10 pts from 5) | W W L L L / D D W W W |
 | 8 | Granada v Girona | LaLiga Hypermotion (Segunda), Estadio Nuevo Los Carmenes. Not Copa. (WS) | Only 2 meetings in 2019-26 data, both La Liga 2023-24 (Granada 2-4, 0-7). Both older than 2 years, different division. Home view W0 D0 L2 | not found | Granada 3rd/22, 31 pts, 16 played. Girona 4th/22, 30 pts, 17 played. Home-only: Granada 7th. Away-only: Girona 10th | D W D W W / W L W W L |
 | 9 | Dep. La Coruna v Athletic | LaLiga EA Sports (Primera), Riazor. Not Copa. (WS) | No league meeting in 2019-26 data (Depor was in Segunda). WS snippet only: 12 meetings, Depor 4 W, 5 D, Athletic 3 W (undated, unverified) | not found | Athletic 8th/20, 20 pts, 14 played. Depor 12th/20, 18 pts, 15 played. Home-only: Depor 15th. Away-only: Athletic 12th | W L L D W / D W L D W |
 | 10 | Casa Pia v Nacional | Liga Portugal (Primeira), 13 played each. Venue per WS: Estadio Municipal de Rio Maior | W1 D1 L2 (only 4 meetings in data, 2024-26) | not found | Nacional 13th/18, 13 pts. Casa Pia 15th/18, 10 pts. Home-only: Casa Pia 18th/18 (1 pt from 6). Away-only: Nacional 14th | D D D L W / L W W L W |
@@ -40,7 +40,7 @@ Card kickoffs convert to local time as follows. Several do not match the sources
   - 21 Apr 2024, Freiburg 1-1 Mainz
   - Home view: W0 D3 L2.
   - At Mainz (last 4 in data: 2026, 2025, Dec 2023, Mar 2023): L, D, L, D.
-  - Everything is within 3 years except the 21 Apr 2024 game (about 2 years 8 months, so also inside).
+  - All five meetings are within 3 years and in the same division.
   - WS background: the 4-0 in Nov 2025 was Mainz's heaviest defeat of that season, and coach Henriksen was sacked days later.
 - **Table (CSV-live):**
   - Freiburg 4th: P12, 24 pts, GF24 GA13, GD +11. Mainz 9th: P12, 16 pts, GF24 GA24, GD 0.
@@ -187,6 +187,6 @@ Card kickoffs convert to local time as follows. Several do not match the sources
 {"n": 7, "profile": {"h2h_home_view": "L L D D D", "h2h_meetings": 5, "home_pos": 9, "away_pos": 4, "teams": 18, "home_form": "W W L L L", "away_form": "D D W W W", "weather": {"temp_c": null, "rain_mm": null, "rain_pct": null, "wind_kmh": null, "gust_kmh": null, "flag": null}, "captured": "2026-12-08 EAT"}}
 {"n": 8, "profile": {"h2h_home_view": "L L", "h2h_meetings": 2, "home_pos": 3, "away_pos": 4, "teams": 22, "home_form": "D W D W W", "away_form": "W L W W L", "weather": {"temp_c": null, "rain_mm": null, "rain_pct": null, "wind_kmh": null, "gust_kmh": null, "flag": null}, "captured": "2026-12-08 EAT"}}
 {"n": 9, "profile": {"h2h_home_view": null, "h2h_meetings": null, "home_pos": 12, "away_pos": 8, "teams": 20, "home_form": "W L L D W", "away_form": "D W L D W", "weather": {"temp_c": null, "rain_mm": null, "rain_pct": null, "wind_kmh": null, "gust_kmh": null, "flag": null}, "captured": "2026-12-08 EAT"}}
-{"n": 10, "profile": {"h2h_home_view": "D L W L", "h2h_meetings": 4, "home_pos": 15, "away_pos": 13, "teams": 18, "home_form": "D D D L W", "away_form": "L W W L W", "weather": {"temp_c": null, "rain_mm": null, "rain_pct": null, "wind_kmh": null, "gust_kmh": null, "flag": null}, "captured": "2026-12-08 EAT"}}
+{"n": 10, "profile": {"h2h_home_view": "D L L W", "h2h_meetings": 4, "home_pos": 15, "away_pos": 13, "teams": 18, "home_form": "D D D L W", "away_form": "L W W L W", "weather": {"temp_c": null, "rain_mm": null, "rain_pct": null, "wind_kmh": null, "gust_kmh": null, "flag": null}, "captured": "2026-12-08 EAT"}}
 {"n": 11, "profile": {"h2h_home_view": "D L W L L", "h2h_meetings": 5, "home_pos": 4, "away_pos": 5, "teams": 16, "home_form": "L W W W W", "away_form": "W D W L L", "weather": {"temp_c": null, "rain_mm": null, "rain_pct": null, "wind_kmh": null, "gust_kmh": null, "flag": null}, "captured": "2026-12-08 EAT"}}
 {"n": 12, "profile": {"h2h_home_view": "L W L L L", "h2h_meetings": 5, "home_pos": 9, "away_pos": 5, "teams": 18, "home_form": "W L D L L", "away_form": "W W D D L", "weather": {"temp_c": null, "rain_mm": null, "rain_pct": null, "wind_kmh": null, "gust_kmh": null, "flag": null}, "captured": "2026-12-08 EAT"}}
