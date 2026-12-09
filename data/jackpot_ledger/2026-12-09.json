@@ -1,7 +1,7 @@
 {
  "slate_id": "2026-12-09",
  "product": "13-game midweek card (Wed 9 - Thu 10 Dec)",
- "notes": "Pasted by the user Wed 9 Dec 2026; kickoffs as on the card (EAT). Odds = card prices. Competitions for games 8-13 to be confirmed by research.",
+ "notes": "Pasted by the user Wed 9 Dec 2026; kickoffs as on the card (EAT). Odds = card prices. Competitions for games 8-13 to be confirmed by research. Slips built Wed 9 Dec before line-ups; blended prices for games 8, 9, 10, 12; no R23 tilt.",
  "games": [
   {
    "n": 1,
@@ -37,7 +37,8 @@
     2.8,
     3.05,
     2.7
-   ]
+   ],
+   "p_under": 0.55
   },
   {
    "n": 4,
@@ -61,7 +62,8 @@
     2.49,
     3.95,
     2.6
-   ]
+   ],
+   "p_under": 0.32
   },
   {
    "n": 6,
@@ -97,7 +99,16 @@
     3.0,
     4.0,
     2.19
-   ]
+   ],
+   "other_odds": {
+    "odds": [
+     2.87,
+     3.75,
+     2.3
+    ],
+    "source": "Betmines/bet365 9 Dec"
+   },
+   "p_under": 0.37
   },
   {
    "n": 9,
@@ -109,7 +120,15 @@
     3.05,
     3.3,
     2.39
-   ]
+   ],
+   "other_odds": {
+    "odds": [
+     3.0,
+     3.3,
+     2.45
+    ],
+    "source": "William Hill (Kairat) + Coral (Craiova), draw = card"
+   }
   },
   {
    "n": 10,
@@ -121,7 +140,15 @@
     2.6,
     3.7,
     2.5
-   ]
+   ],
+   "other_odds": {
+    "odds": [
+     2.66,
+     3.7,
+     2.62
+    ],
+    "source": "Smarkets, draw = card"
+   }
   },
   {
    "n": 11,
@@ -145,7 +172,15 @@
     2.47,
     3.4,
     2.85
-   ]
+   ],
+   "other_odds": {
+    "odds": [
+     2.6,
+     3.4,
+     2.7
+    ],
+    "source": "kerkida.net 9 Dec (bookmaker unnamed), draw = card"
+   }
   },
   {
    "n": 13,
@@ -158,6 +193,61 @@
     3.5,
     2.41
    ]
+  }
+ ],
+ "slips": [
+  {
+   "name": "S1",
+   "category": "13/13",
+   "style": "fav+3 cheapest draws",
+   "picks": "H H D D H A H A A A H D A",
+   "played": null,
+   "reasons": {
+    "3": "draw-rule",
+    "4": "draw-rule",
+    "12": "draw-rule"
+   },
+   "reason_text": {
+    "3": "draw-rule: cheapest draw (4.0 pts behind the favourite); Derby 1 goal in last 4, Ozoh out 3-4 months; Bristol City 1 pt from last 6; bookmaker under 2.5 about 55%",
+    "4": "draw-rule: 2nd-cheapest draw (6.8 pts); Portsmouth 12 out, one fit centre-back, Dia suspended v Preston with one senior striker (portsmouth.co.uk, lep.co.uk 8-9 Dec)",
+    "12": "draw-rule: 3rd-cheapest draw (9.6 pts); Mjallby failed to score in 13 of 30 league games, last game 29 Nov; Pafos 3 goals in 4 European games, new coach Hake's first game"
+   }
+  },
+  {
+   "name": "S2",
+   "category": "13/13",
+   "style": "near-even-tweaks (partners optimiser, R24)",
+   "picks": "H H D D A A H A A H H H A",
+   "played": null,
+   "reasons": {
+    "3": "draw-rule",
+    "4": "draw-rule",
+    "5": "news",
+    "10": "optimiser"
+   },
+   "reason_text": {
+    "3": "draw-rule: cheapest draw (4.0 pts behind the favourite); Derby 1 goal in last 4, Ozoh out 3-4 months; Bristol City 1 pt from last 6; bookmaker under 2.5 about 55%",
+    "4": "draw-rule: 2nd-cheapest draw (6.8 pts); Portsmouth 12 out, one fit centre-back, Dia suspended v Preston with one senior striker (portsmouth.co.uk, lep.co.uk 8-9 Dec)",
+    "5": "news: Lens missing Edouard and Baidoo (virus); Lens 34th, 4 straight European defeats incl. 1-9 v Como, third coach of the season; game within 2 pts",
+    "10": "optimiser: toss-up (1 pt apart on blended prices); Hoffenheim 1-1-4 away in the Bundesliga, no away win in Europe; Anderlecht 5-1-0 at home"
+   }
+  },
+  {
+   "name": "S3",
+   "category": "13/13",
+   "style": "near-even-tweaks (partners optimiser, R24) + 1 news change",
+   "picks": "H D D H H A H A A A H H A",
+   "played": null,
+   "reasons": {
+    "2": "news",
+    "3": "draw-rule",
+    "4": "news"
+   },
+   "reason_text": {
+    "2": "news: Empoli (bottom) without Monaco, Magnino, Cauz, Bandinelli, Saporiti doubtful, Popov unfit (Empoli Channel 8 Dec); Sudtirol 7 draws in 15, 73% under 2.5",
+    "3": "draw-rule: cheapest draw (4.0 pts behind the favourite); Derby 1 goal in last 4, Ozoh out 3-4 months; Bristol City 1 pt from last 6; bookmaker under 2.5 about 55%",
+    "4": "news: Portsmouth 12 out, only one fit centre-back (Poole), Dia suspended (portsmouth.co.uk 8-9 Dec); hand change from the optimiser's Portsmouth, cost 0.02 pts of P(any slip >= 10)"
+   }
   }
  ]
 }
