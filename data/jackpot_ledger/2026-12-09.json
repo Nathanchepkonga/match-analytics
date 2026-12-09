@@ -1,0 +1,163 @@
+{
+ "slate_id": "2026-12-09",
+ "product": "13-game midweek card (Wed 9 - Thu 10 Dec)",
+ "notes": "Pasted by the user Wed 9 Dec 2026; kickoffs as on the card (EAT). Odds = card prices. Competitions for games 8-13 to be confirmed by research.",
+ "games": [
+  {
+   "n": 1,
+   "kickoff": "2026-12-09 22:00",
+   "league": "Italy Serie B",
+   "home": "Catanzaro",
+   "away": "Virtus Entella",
+   "odds": [
+    1.95,
+    3.3,
+    3.65
+   ]
+  },
+  {
+   "n": 2,
+   "kickoff": "2026-12-09 22:00",
+   "league": "Italy Serie B",
+   "home": "Empoli",
+   "away": "Sudtirol",
+   "odds": [
+    2.31,
+    3.05,
+    3.05
+   ]
+  },
+  {
+   "n": 3,
+   "kickoff": "2026-12-09 22:45",
+   "league": "England Championship",
+   "home": "Derby",
+   "away": "Bristol City",
+   "odds": [
+    2.8,
+    3.05,
+    2.7
+   ]
+  },
+  {
+   "n": 4,
+   "kickoff": "2026-12-09 22:45",
+   "league": "England Championship",
+   "home": "Preston",
+   "away": "Portsmouth",
+   "odds": [
+    2.8,
+    3.2,
+    2.6
+   ]
+  },
+  {
+   "n": 5,
+   "kickoff": "2026-12-09 23:00",
+   "league": "UEFA Champions League",
+   "home": "Lens",
+   "away": "Bodo/Glimt",
+   "odds": [
+    2.49,
+    3.95,
+    2.6
+   ]
+  },
+  {
+   "n": 6,
+   "kickoff": "2026-12-09 23:00",
+   "league": "UEFA Champions League",
+   "home": "Borussia Dortmund",
+   "away": "Inter",
+   "odds": [
+    2.75,
+    3.8,
+    2.4
+   ]
+  },
+  {
+   "n": 7,
+   "kickoff": "2026-12-09 23:00",
+   "league": "UEFA Champions League",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "odds": [
+    2.28,
+    3.8,
+    2.95
+   ]
+  },
+  {
+   "n": 8,
+   "kickoff": "2026-12-09 23:00",
+   "league": "UEFA (to confirm)",
+   "home": "LASK Linz",
+   "away": "Fenerbahce",
+   "odds": [
+    3.0,
+    4.0,
+    2.19
+   ]
+  },
+  {
+   "n": 9,
+   "kickoff": "2026-12-10 18:30",
+   "league": "UEFA (to confirm)",
+   "home": "Kairat Almaty",
+   "away": "CS U Craiova",
+   "odds": [
+    3.05,
+    3.3,
+    2.39
+   ]
+  },
+  {
+   "n": 10,
+   "kickoff": "2026-12-10 20:45",
+   "league": "UEFA (to confirm)",
+   "home": "Anderlecht",
+   "away": "Hoffenheim",
+   "odds": [
+    2.6,
+    3.7,
+    2.5
+   ]
+  },
+  {
+   "n": 11,
+   "kickoff": "2026-12-10 20:45",
+   "league": "UEFA (to confirm)",
+   "home": "Marseille",
+   "away": "Celta Vigo",
+   "odds": [
+    2.37,
+    3.55,
+    2.9
+   ]
+  },
+  {
+   "n": 12,
+   "kickoff": "2026-12-10 23:00",
+   "league": "UEFA (to confirm)",
+   "home": "Mjallby",
+   "away": "Pafos FC",
+   "odds": [
+    2.47,
+    3.4,
+    2.85
+   ]
+  },
+  {
+   "n": 13,
+   "kickoff": "2026-12-10 23:00",
+   "league": "UEFA (to confirm)",
+   "home": "Lech Poznan",
+   "away": "Ferencvaros TC",
+   "odds": [
+    2.85,
+    3.5,
+    2.41
+   ]
+  }
+ ]
+}
