@@ -248,6 +248,68 @@
     "3": "draw-rule: cheapest draw (4.0 pts behind the favourite); Derby 1 goal in last 4, Ozoh out 3-4 months; Bristol City 1 pt from last 6; bookmaker under 2.5 about 55%",
     "4": "news: Portsmouth 12 out, only one fit centre-back (Poole), Dia suspended (portsmouth.co.uk 8-9 Dec); hand change from the optimiser's Portsmouth, cost 0.02 pts of P(any slip >= 10)"
    }
+  },
+  {
+   "name": "C1",
+   "category": "13/13",
+   "style": "counter-coverage (best when S1 scores 4 or fewer; user request 9 Dec)",
+   "picks": "H D A A A H A A H H D H H",
+   "played": null,
+   "reasons": {
+    "2": "coverage",
+    "5": "coverage",
+    "6": "coverage",
+    "7": "coverage",
+    "9": "coverage",
+    "10": "coverage",
+    "11": "coverage",
+    "13": "coverage"
+   },
+   "reason_text": {
+    "all": "coverage: chosen by simulation to maximise P(10+) in outcomes where S1 gets 4 or fewer right; not research-backed picks"
+   }
+  },
+  {
+   "name": "C2",
+   "category": "13/13",
+   "style": "counter-coverage (best when S1 scores 4 or fewer; user request 9 Dec)",
+   "picks": "D D H A A A H H H H A H H",
+   "played": null,
+   "reasons": {
+    "1": "coverage",
+    "2": "coverage",
+    "3": "coverage",
+    "5": "coverage",
+    "8": "coverage",
+    "9": "coverage",
+    "10": "coverage",
+    "11": "coverage",
+    "13": "coverage"
+   },
+   "reason_text": {
+    "all": "coverage: chosen by simulation to maximise P(10+) in outcomes where S1 gets 4 or fewer right; not research-backed picks"
+   }
+  },
+  {
+   "name": "C3",
+   "category": "13/13",
+   "style": "counter-coverage (best when S1 scores 4 or fewer; user request 9 Dec)",
+   "picks": "H D A A A H H H D H A A H",
+   "played": null,
+   "reasons": {
+    "2": "coverage",
+    "5": "coverage",
+    "6": "coverage",
+    "8": "coverage",
+    "9": "coverage",
+    "10": "coverage",
+    "11": "coverage",
+    "12": "coverage",
+    "13": "coverage"
+   },
+   "reason_text": {
+    "all": "coverage: chosen by simulation to maximise P(10+) in outcomes where S1 gets 4 or fewer right; not research-backed picks"
+   }
   }
  ]
 }
