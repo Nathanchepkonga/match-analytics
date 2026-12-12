@@ -1,7 +1,7 @@
 {
  "slate_id": "2026-12-12",
  "product": "17-game card (Sat 12 - Sun 13 Dec)",
- "notes": "Pasted by the user Tue 8 Dec 2026; kickoffs as on the card (EAT). Odds = card prices. League labels for Spain/Portugal/Norway/Poland/Greece/Belgium are the card's country only; divisions to be confirmed by research.",
+ "notes": "Pasted by the user Tue 8 Dec 2026; kickoffs as on the card (EAT). Odds = card prices. League labels for Spain/Portugal/Norway/Poland/Greece/Belgium are the card's country only; divisions to be confirmed by research. Slips rebuilt Sat 12 Dec at the user's request: S1 kept, S2-S5 each from one analysis angle (user: slips too similar).",
  "games": [
   {
    "n": 1,
@@ -206,6 +206,89 @@
     3.45,
     3.1
    ]
+  }
+ ],
+ "slips": [
+  {
+   "name": "S1",
+   "category": "15/15",
+   "style": "15of15 fav+3 cheapest draws (unchanged)",
+   "picks": "2 - X 1 X X 1 2 2 1 - 1 1 2 2 1 1",
+   "played": null,
+   "reasons": {
+    "3": "draw-rule",
+    "5": "draw-rule",
+    "6": "draw-rule"
+   }
+  },
+  {
+   "name": "S2",
+   "category": "15/15",
+   "style": "angle: venue form (home ppg at home minus away ppg away)",
+   "picks": "2 - 1 1 1 2 2 1 X 2 - 1 1 X X 1 2",
+   "played": null,
+   "reasons": {
+    "3": "research-model",
+    "5": "research-model",
+    "7": "research-model",
+    "8": "research-model",
+    "9": "research-model",
+    "10": "research-model",
+    "14": "research-model",
+    "15": "research-model",
+    "17": "research-model"
+   }
+  },
+  {
+   "name": "S3",
+   "category": "15/15",
+   "style": "angle: fatigue and late news (European games 8-10 Dec)",
+   "picks": "2 - 1 1 2 X 1 2 2 X - 1 1 1 2 X 1",
+   "played": null,
+   "reasons": {
+    "3": "news",
+    "6": "news",
+    "10": "news",
+    "14": "news",
+    "16": "news"
+   }
+  },
+  {
+   "name": "S4",
+   "category": "15/15",
+   "style": "angle: psychology and stakes",
+   "picks": "X - X X X 2 2 1 2 X - 1 1 1 2 1 2",
+   "played": null,
+   "reasons": {
+    "1": "psychology",
+    "3": "psychology",
+    "4": "psychology",
+    "5": "psychology",
+    "7": "psychology",
+    "8": "psychology",
+    "10": "psychology",
+    "14": "psychology",
+    "17": "psychology"
+   }
+  },
+  {
+   "name": "S5",
+   "category": "15/15",
+   "style": "angle: shot numbers (venue shots-on-target share)",
+   "picks": "1 - X X X X 2 1 1 X - 1 1 2 1 1 1",
+   "played": null,
+   "reasons": {
+    "1": "research-model",
+    "3": "research-model",
+    "4": "research-model",
+    "5": "research-model",
+    "6": "research-model",
+    "7": "research-model",
+    "8": "research-model",
+    "9": "research-model",
+    "10": "research-model",
+    "15": "research-model"
+   }
   }
  ]
 }
