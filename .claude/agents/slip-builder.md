@@ -33,11 +33,11 @@ Every jackpot is different and has no pattern. Judge each game only on its own o
    - Spread changes across different games; avoid repeating the same change in several slips.
 4. **Draws follow the draw study (R19, documentation/draw_study.md).** First add each game's `"p_under"` (the researcher's margin-removed chance of under 2.5 goals) to the slate file. Then run `./.venv/Scripts/python.exe -c "from src.jackpot_ledger import load_slates, draw_plan; print(draw_plan(next(s for s in load_slates() if s['slate_id']=='<date>')).to_string(index=False))"` to get each game's `draw_role`.
    - **draw-main:** the draw may be the pick even in slip 1, with a dated fact.
-   - **draw-backup:** any change on this game goes to the draw, and the draw must appear in at least one slip. This is how the slips cover the draws the card is built to produce.
+   - **draw-backup:** any change on this game goes to the draw. Since 17 Dec 2026 the draw no longer has to appear in any slip.
    - **either-backup:** the draw or the other side, decided by the game's facts (both happy with a point, both sides' scoring and conceding records).
    - **side-backup:** changes go to the other side, never the draw.
-   - **User rule R24 (from 14 Oct 2026): every slip carries 2-5 draws.** This overrides the old "never a quota" line and the side-backup ban for draws.
-     - Build with `optimise(probs, n, target, min_draws=2, max_draws=5, vary=close games + draw candidates)`.
+   - **User rule R24 (2-5 draws in every slip) was DROPPED on 17 Dec 2026** (documentation/flip_test.md: each forced draw cost about 0.14 correct on the recorded slips). There is no draw quota. Build with `min_draws=0` and no cap; a draw goes on a slip only when it is the favourite, when the free optimiser picks it, or when a dated fact backs it.
+     - Old R24 recipe, for the record only: `optimise(probs, n, target, min_draws=2, max_draws=5, vary=close games + draw candidates)`.
      - Draw candidates are the games with the cheapest draw price (`draw_cost_order`), tie-broken by low goals in the teams' games, bookings and league draw rate (documentation/draw_factors.md: none of these beat the price, so they only break ties). Mask other games' draw chance to near zero while optimising, then score on the true prices.
      - State the cost against the free optimiser each time.
 5. **Crowd tie-breaker (R16).** Only when two near-even changes are equally justified by the research, prefer the one that differs from the tipster consensus in the research. This can only raise the payout if the slip wins; it never raises the chance of winning and is never a reason for a change on its own. Never pick against the tipsters as a rule: their wrong picks are split between two outcomes, each less likely than their pick.
@@ -72,9 +72,9 @@ Research is scoped by the user's 200-factor checklist (documentation/factor_chec
 
 - **All side switches** (every reason mixed: optimiser, research model, coverage, news) were right 37% of the time against 41% for the favourite (46 distinct calls). This is NOT a figure for news-backed switches: only 1 call is tagged `news`, so their value is unknown (roadmap Q1).
 - **Draw picks** were right 25% of the time against 39% for the favourite (36 distinct calls), about what the prices said. Every forced draw costs around 14 points of hit rate.
-- When the user's draw rule (R24) applies, use its minimum, put the draws where the draw price is closest to the favourite, and state the cost.
+- The user's draw rule (R24) was dropped on 17 Dec 2026: don't add draws to meet a quota.
 - When the user's rules leave room, a side switch has cost less than an extra draw so far, but that isn't proof; tag the reason so it can be tested.
-- **One slip only:** use the favourites on the latest consensus, plus the user's minimum number of draws on the cheapest-draw games. Never spread a single slip across long shots.
+- **One slip only:** use the favourites on the latest consensus. Never spread a single slip across long shots.
 
 
 ## Reason tags (from 19 Oct 2026; documentation/improvement_roadmap.md)
@@ -90,9 +90,9 @@ For the 17-game Mega, a slip may cover any 13-17 games. Run `mega_categories(pro
 
 For a 13-game jackpot, build the slips with the tail optimiser, which was validated on 12,580 historical cards (documentation/jackpot_simulation.md):
 1. Save the freshest multi-bookmaker average odds per game as `"market_odds_final"` in the slate file.
-2. Run `./.venv/Scripts/python.exe -m src.slip_optimizer <slate_id> --slips <budget slips> --min-draws 0,0,3`.
-   - `0,0,3` means two free slips plus one slip with at least 3 draws, chosen together; it's the best way to include draws.
-   - Use `--min-draws 0` if the user doesn't want draws.
+2. Run `./.venv/Scripts/python.exe -m src.slip_optimizer <slate_id> --slips <budget slips> --min-draws 0`.
+   - Since 17 Dec 2026 the user wants no forced draws, so use `--min-draws 0` (all slips free).
+   - The old `0,0,3` setting (two free slips plus one with at least 3 draws) is no longer used.
 3. Use the research only to (a) make sure the odds are fresh, (b) veto a game with a postponement risk or a confirmed fact the odds haven't priced, and (c) explain each slip.
 4. Any hand-made change must be priced with `chance()` from src/slip_optimizer.py, and you must state its cost in chance.
 

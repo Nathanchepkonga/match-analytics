@@ -30,3 +30,4 @@ Draws cost more than they cover.
 - **Where the slips picked a draw:** across 63 distinct games, the draw happened 27% of the time and the favourite won 41%.
 - **Average correct by draws per slip:** 6.2 with 0 draws (25 slips), 5.6 with 3 draws (45 slips), 4.5 with 2 draws (12 slips).
 - **Cost:** the draw rule (R24, 2-5 draws per slip) costs about 0.14 correct per forced draw.
+- **Outcome:** the user dropped R24 on 17 Dec 2026. Slip 1 is now the favourite on every game, and there is no draw quota (`src/card_builder.py` defaults to `--draws 0`).

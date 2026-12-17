@@ -5,9 +5,11 @@ Recipe (documentation/pool_backtest.md, mega_categories.md, prediction_factor_ma
    no Betika), add any dated news adjustments, then apply the R23 SportPesa tilt.
 2. Category: for a 17-game Mega card play 15/15, leaving out the two games with the smallest
    favourite chance (`--category 17` keeps all).
-3. S1 = favourites + draws on the `--draws` cheapest-draw games (favourite chance minus draw chance).
+3. S1 = the favourite on every game. `--draws k` puts draws on the k cheapest-draw games instead
+   (favourite chance minus draw chance); the default is 0 since the forced-draw rule R24 was dropped
+   on 17 Dec 2026 (documentation/flip_test.md: forced draws cost about 0.14 correct each).
 4. Partners: slips chosen with S1 fixed to maximise P(at least one slip >= target), each at most
-   `--max-changes` games different from S1 and with 3-5 draws (user rule).
+   `--max-changes` games different from S1. No draw quota: a draw appears only where the search picks it.
 
 Run: python -m src.card_builder data/jackpot_ledger/2026-11-29.json --odds-key book_odds_2026-11-27
      [--adjust adj.json] [--category 15] [--slips 3] [--save]
@@ -48,7 +50,7 @@ def consensus(games: List[Dict], key: str, adjust: Dict = None) -> np.ndarray:
 
 
 def partners(p: np.ndarray, s1: np.ndarray, n: int = 2, target: int = 10, max_changes: int = 3,
-             min_draws: int = 3, max_draws: int = 5, n_vary: int = 8) -> List[np.ndarray]:
+             min_draws: int = 0, max_draws: int = None, n_vary: int = 8) -> List[np.ndarray]:
     """Exact search over the closest / cheapest-draw games for `n` slips that, with S1, maximise
     P(at least one slip >= target)."""
     k = len(p)
@@ -72,7 +74,8 @@ def partners(p: np.ndarray, s1: np.ndarray, n: int = 2, target: int = 10, max_ch
     s1i = int(np.where((pats == s1v).all(1))[0][0])
     nd = (pats == 1).sum(1) + int((s1[rest] == 1).sum())
     diff = (pats != s1v).sum(1)
-    ok = np.where((nd >= min_draws) & (nd <= max_draws) & (diff >= 1) & (diff <= max_changes))[0]
+    hi = k if max_draws is None else max_draws
+    ok = np.where((nd >= min_draws) & (nd <= hi) & (diff >= 1) & (diff <= max_changes))[0]
     chosen, best = [], match[:, s1i].copy()
     for _ in range(n):
         c = int(ok[int(np.argmax([score(np.maximum(best, match[:, x])) for x in ok]))])
@@ -93,7 +96,7 @@ def partners(p: np.ndarray, s1: np.ndarray, n: int = 2, target: int = 10, max_ch
 
 
 def build(slate: Dict, key: str, adjust: Dict = None, category: int = 15, n_slips: int = 3,
-          n_draws: int = 3, target: int = 10, max_changes: int = 3) -> Dict:
+          n_draws: int = 0, target: int = 10, max_changes: int = 3) -> Dict:
     games = slate["games"]
     probs = consensus(games, key, adjust)
     keep = np.arange(len(games))
@@ -136,11 +139,12 @@ def main():
     ap.add_argument("--adjust")
     ap.add_argument("--category", type=int, default=15)
     ap.add_argument("--slips", type=int, default=3)
+    ap.add_argument("--draws", type=int, default=0, help="draws in S1 on the cheapest-draw games (R24 dropped: 0)")
     ap.add_argument("--save", action="store_true")
     a = ap.parse_args()
     slate = json.load(open(a.slate, encoding="utf-8"))
     adjust = json.load(open(a.adjust, encoding="utf-8")) if a.adjust else {}
-    r = build(slate, a.odds_key, adjust, a.category, a.slips)
+    r = build(slate, a.odds_key, adjust, a.category, a.slips, n_draws=a.draws)
     for i, g in enumerate(slate["games"]):
         pr = r["probs"][i]
         s = np.sort(pr)

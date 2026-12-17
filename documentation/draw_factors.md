@@ -28,9 +28,11 @@ add a standing rule that every slip carries 2-5 draws. Code: `python -m src.draw
 - So the best way to decide *where* to put draws is the draw price itself: highest draw chance first, or cheapest draw relative to the favourite.
 - Use bookings and the teams' goal records only to break ties between games with the same draw price.
 
-## The rule (R24, user, from 14 Oct 2026)
+## The rule (R24, user, from 14 Oct 2026; DROPPED 17 Dec 2026)
 
-**Every slip carries 2-5 draws.** Build with `optimise(probs, n, target, min_draws=2, max_draws=5, vary=...)`:
+**Dropped by the user on 17 Dec 2026:** forced draws cost about 0.14 correct each on the recorded slips (documentation/flip_test.md). No slip has a draw quota now. The text below is the old rule, kept for the record.
+
+**Every slip carried 2-5 draws.** Build with `optimise(probs, n, target, min_draws=2, max_draws=5, vary=...)`:
 - `vary` holds the close games plus the draw candidates.
 - Draws go only on the draw candidates: the games with the cheapest draw price, tie-broken by low goals, bookings and league draw rate. Mask the other games' draw chance to near zero during the search, then score on the true prices.
 - State the cost each time.

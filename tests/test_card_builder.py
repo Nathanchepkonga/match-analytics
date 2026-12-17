@@ -29,8 +29,13 @@ def test_build_mega_15_category_rules():
     r = build(_slate(), "book", category=15, n_slips=3)
     assert len(r["left_out"]) == 2 and len(r["slips"]) == 3
     s1 = r["slips"][0]
-    assert (s1 == 1).sum() == 3
+    p = r["probs"][r["keep"]]
+    assert (s1 == p.argmax(1)).all()          # no forced draws: S1 is the favourites slip
     for s in r["slips"][1:]:
-        assert 3 <= (s == 1).sum() <= 5
         assert 1 <= (s != s1).sum() <= 3
     assert r["set"]["P_any>=10"] >= r["per_slip"]["S1"]["P>=10"] - 0.5
+
+
+def test_build_draws_option_still_available():
+    r = build(_slate(), "book", category=15, n_slips=1, n_draws=3)
+    assert (r["slips"][0] == 1).sum() == 3

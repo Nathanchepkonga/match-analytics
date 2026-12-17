@@ -18,11 +18,11 @@ Check each item and report PASS or FAIL with the exact game and slip involved:
 5. **The 2-3 clearest favourites are never changed.**
 6. **No banned style** is used (any style the ledger marks "worse than the favourite", plus `contrarian-coverage`). `tail-optimizer` slips (src/slip_optimizer.py, validated in documentation/jackpot_simulation.md) are allowed. They should equal the optimiser's output for the stated draw setting; any hand change needs a stated `chance()` cost.
 7. **Draws follow `draw_role`** (run `draw_plan` from src/jackpot_ledger.py on the slate):
-   - A draw in slip 1 only on a draw-main game.
-   - A change on a draw-backup game goes to the draw, and every draw-backup game has a draw in at least one slip.
+   - A draw in slip 1 only where the draw is the favourite.
+   - A change on a draw-backup game goes to the draw (no longer required to appear in any slip, since 17 Dec 2026).
    - A change on a side-backup game never goes to the draw.
    - Either choice is fine on an either-backup game, with a reason.
-   - **R24 (user rule from 14 Oct 2026): every slip has 2-5 draws.** FAIL a slip with fewer than 2 or more than 5. The draws should sit on the cheapest-draw games (`draw_cost_order` in src/slip_optimizer.py, ties broken per documentation/draw_factors.md). R24 overrides the side-backup ban and check 11's "no draw target" for draws only, and the cost against the free optimiser must be stated.
+   - **R24 (2-5 draws in every slip) was DROPPED by the user on 17 Dec 2026.** Do not FAIL a slip for its number of draws. Instead FAIL any draw that is not the favourite, not chosen by the free optimiser, and has no dated fact behind it (a draw added only to meet a quota). Slip 1 must be the favourite on every game.
 8. **Freshness.** Odds and team news are from within about 24 hours of kickoff. Prediction-site numbers are not used as inputs. The only allowed use of tipster picks is the R16 tie-breaker between two equally justified near-even changes; no change exists only because tipsters disagree with it or agree with the favourite.
 9. **Honest chances** are stated: the par score from the odds next to a random slip's, and each slip's chance of 10+, 12+ and all games correct. The text does not suggest the slips are likely to win.
 10. **Saved.** The slate is saved to data/jackpot_ledger/ with picks, style tags, the tipster picks and each game's match-profiler profile, so it can be scored later.
