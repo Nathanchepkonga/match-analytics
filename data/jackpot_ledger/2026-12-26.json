@@ -207,5 +207,55 @@
     2.65
    ]
   }
- ]
+ ],
+ "slips": [
+  {
+   "name": "S1",
+   "category": "15/15",
+   "style": "favourites (market consensus, SportPesa tilt, no draw quota)",
+   "picks": "1 1 - 2 1 2 2 1 2 1 1 2 2 1 - 2 1",
+   "played": null,
+   "reasons": {
+    "12": "late-move"
+   },
+   "reason_text": {
+    "12": "late-move: market average + Betfair have Altrincham slightly ahead (card had Scunthorpe 2.42 v 2.45)"
+   }
+  },
+  {
+   "name": "S2",
+   "category": "15/15",
+   "style": "near-even-tweaks (partners optimiser, <=3 changes)",
+   "picks": "1 1 - 1 1 2 2 1 2 2 1 1 2 1 - 2 1",
+   "played": null,
+   "reasons": {
+    "4": "optimiser",
+    "10": "optimiser"
+   },
+   "reason_text": {
+    "4": "optimiser: near-even, Falkirk 3 pts behind Dundee United at home",
+    "10": "optimiser: near-even, Walsall 4.5 pts behind; Walsall 7th v Rovers 21st in League Two"
+   }
+  },
+  {
+   "name": "S3",
+   "category": "15/15",
+   "style": "near-even-tweaks (partners optimiser, <=3 changes)",
+   "picks": "1 1 - 2 1 1 2 1 2 1 1 2 2 1 - 1 2",
+   "played": null,
+   "reasons": {
+    "6": "optimiser",
+    "12": "late-move",
+    "16": "optimiser",
+    "17": "optimiser"
+   },
+   "reason_text": {
+    "6": "optimiser: near-even, Peterborough 6 pts behind Wycombe at home",
+    "12": "late-move: market average + Betfair have Altrincham slightly ahead (card had Scunthorpe 2.42 v 2.45)",
+    "16": "optimiser: card had the sides level; market prefers Hednesford",
+    "17": "optimiser: near-even, Cercle 6 pts behind Kortrijk"
+   }
+  }
+ ],
+ "market_source": "football-data.co.uk fixtures.csv 25 Dec (Avg = average of bet365, Betfred, BetVictor, BW, Paddy Power, Sky Bet; plus Betfair exchange) for games 1-12, 17; Bet365/best prices + card for 14-16; card only for 13"
 }
