@@ -255,6 +255,37 @@
     "16": "optimiser: card had the sides level; market prefers Hednesford",
     "17": "optimiser: near-even, Cercle 6 pts behind Kortrijk"
    }
+  },
+  {
+   "name": "S4",
+   "category": "15/15",
+   "style": "angle: venue form (home team's home points per game v away team's away; draw only if within 0.06; non-league uses overall ppg)",
+   "picks": "1 2 - X 1 2 1 1 2 2 1 X 2 X - 2 2",
+   "played": null,
+   "reasons": {
+    "2": "research-model",
+    "4": "research-model",
+    "7": "research-model",
+    "10": "research-model",
+    "12": "research-model",
+    "14": "research-model",
+    "17": "research-model"
+   }
+  },
+  {
+   "name": "S5",
+   "category": "15/15",
+   "style": "angle: tight low-scoring games (draws on the 5 games with the smallest favourite-minus-draw gap and under-2.5 >= 45%; favourites elsewhere)",
+   "picks": "1 X - 2 X 2 2 X X X 1 2 2 1 - 2 1",
+   "played": null,
+   "reasons": {
+    "2": "research-model",
+    "5": "research-model",
+    "8": "research-model",
+    "9": "research-model",
+    "10": "research-model",
+    "12": "research-model"
+   }
   }
  ],
  "market_source": "football-data.co.uk fixtures.csv 25 Dec (Avg = average of bet365, Betfred, BetVictor, BW, Paddy Power, Sky Bet; plus Betfair exchange) for games 1-12, 17; Bet365/best prices + card for 14-16; card only for 13"
