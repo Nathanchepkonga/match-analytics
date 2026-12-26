@@ -288,5 +288,20 @@
    }
   }
  ],
- "market_source": "football-data.co.uk fixtures.csv 25 Dec (Avg = average of bet365, Betfred, BetVictor, BW, Paddy Power, Sky Bet; plus Betfair exchange) for games 1-12, 17; Bet365/best prices + card for 14-16; card only for 13"
+ "market_source": "football-data.co.uk fixtures.csv 25 Dec (Avg = average of bet365, Betfred, BetVictor, BW, Paddy Power, Sky Bet; plus Betfair exchange) for games 1-12, 17; Bet365/best prices + card for 14-16; card only for 13",
+ "final_slips": {
+  "chosen": [
+   "S1",
+   "S2",
+   "S3",
+   "S5"
+  ],
+  "shown_as": {
+   "S1": "Slip 1",
+   "S2": "Slip 2",
+   "S3": "Slip 3",
+   "S5": "Slip 4"
+  },
+  "note": "Match-day check 26 Dec ~10:15 UTC: no postponements, no favourite changes, line-ups not yet out. Best 4-slip set by P(any >= 10): 7.98%."
+ }
 }
