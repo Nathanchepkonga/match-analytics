@@ -286,22 +286,58 @@
     "10": "research-model",
     "12": "research-model"
    }
+  },
+  {
+   "name": "D1",
+   "category": "15/15",
+   "style": "draw-rule: user asked 26 Dec for at least 2 draws in each of slips 1-3 (fav + 2 cheapest draws; partners min_draws=2)",
+   "picks": "1 X - 2 1 2 2 X 2 1 1 2 2 1 - 2 1",
+   "played": null,
+   "reasons": {
+    "2": "draw-rule",
+    "8": "draw-rule",
+    "12": "late-move"
+   }
+  },
+  {
+   "name": "D2",
+   "category": "15/15",
+   "style": "draw-rule: user asked 26 Dec for at least 2 draws in each of slips 1-3 (fav + 2 cheapest draws; partners min_draws=2)",
+   "picks": "1 1 - 2 1 2 2 X 2 1 1 1 2 1 - X 1",
+   "played": null,
+   "reasons": {
+    "8": "draw-rule",
+    "16": "draw-rule"
+   }
+  },
+  {
+   "name": "D3",
+   "category": "15/15",
+   "style": "draw-rule: user asked 26 Dec for at least 2 draws in each of slips 1-3 (fav + 2 cheapest draws; partners min_draws=2)",
+   "picks": "1 X - 1 1 2 2 1 2 X 1 2 2 1 - 2 1",
+   "played": null,
+   "reasons": {
+    "2": "draw-rule",
+    "4": "optimiser",
+    "10": "draw-rule",
+    "12": "late-move"
+   }
   }
  ],
  "market_source": "football-data.co.uk fixtures.csv 25 Dec (Avg = average of bet365, Betfred, BetVictor, BW, Paddy Power, Sky Bet; plus Betfair exchange) for games 1-12, 17; Bet365/best prices + card for 14-16; card only for 13",
  "final_slips": {
   "chosen": [
-   "S1",
-   "S2",
-   "S3",
+   "D1",
+   "D2",
+   "D3",
    "S5"
   ],
   "shown_as": {
-   "S1": "Slip 1",
-   "S2": "Slip 2",
-   "S3": "Slip 3",
+   "D1": "Slip 1",
+   "D2": "Slip 2",
+   "D3": "Slip 3",
    "S5": "Slip 4"
   },
-  "note": "Match-day check 26 Dec ~10:15 UTC: no postponements, no favourite changes, line-ups not yet out. Best 4-slip set by P(any >= 10): 7.98%."
+  "note": "User asked 26 Dec for at least 2 draws in slips 1-3. Set P(any >= 10) 6.64% (was 8.02% with no draws in slips 1-3)."
  }
 }
