@@ -322,22 +322,76 @@
     "10": "draw-rule",
     "12": "late-move"
    }
+  },
+  {
+   "name": "T1",
+   "category": "15/15",
+   "style": "draw-rule: user asked 26 Dec for 3 draws in each of slips 1-3, placed by draw research and spread across slips",
+   "picks": "1 X - 2 1 2 2 X 2 1 1 2 2 1 - X 1",
+   "played": null,
+   "reasons": {
+    "2": "draw-rule",
+    "8": "draw-rule",
+    "12": "late-move",
+    "16": "draw-rule"
+   },
+   "reason_text": {
+    "2": "two of the bottom four in the Championship, under 2.5 52%",
+    "8": "cheapest draw on the card (31%), under 2.5 57%, Newport 5 draws in 10 away",
+    "16": "3rd-cheapest draw (no league data)"
+   }
+  },
+  {
+   "name": "T2",
+   "category": "15/15",
+   "style": "draw-rule: user asked 26 Dec for 3 draws in each of slips 1-3, placed by draw research and spread across slips",
+   "picks": "1 1 - X 1 2 2 1 2 X 1 1 2 X - 2 1",
+   "played": null,
+   "reasons": {
+    "4": "draw-rule",
+    "10": "draw-rule",
+    "14": "draw-rule"
+   },
+   "reason_text": {
+    "4": "level on points per game, identical venue records, last meeting 1-1",
+    "10": "Walsall 7 draws in 10 away games",
+    "14": "bottom two of the National League South, 1 point apart"
+   }
+  },
+  {
+   "name": "T3",
+   "category": "15/15",
+   "style": "draw-rule: user asked 26 Dec for 3 draws in each of slips 1-3, placed by draw research and spread across slips",
+   "picks": "1 1 - 2 1 1 2 1 X 1 1 2 2 X - X 1",
+   "played": null,
+   "reasons": {
+    "6": "optimiser",
+    "9": "draw-rule",
+    "12": "late-move",
+    "14": "draw-rule",
+    "16": "draw-rule"
+   },
+   "reason_text": {
+    "9": "Crawley 4 draws in 10 home games",
+    "14": "bottom two of the National League South, 1 point apart",
+    "16": "3rd-cheapest draw (no league data)"
+   }
   }
  ],
  "market_source": "football-data.co.uk fixtures.csv 25 Dec (Avg = average of bet365, Betfred, BetVictor, BW, Paddy Power, Sky Bet; plus Betfair exchange) for games 1-12, 17; Bet365/best prices + card for 14-16; card only for 13",
  "final_slips": {
   "chosen": [
-   "D1",
-   "D2",
-   "D3",
+   "T1",
+   "T2",
+   "T3",
    "S5"
   ],
   "shown_as": {
-   "D1": "Slip 1",
-   "D2": "Slip 2",
-   "D3": "Slip 3",
+   "T1": "Slip 1",
+   "T2": "Slip 2",
+   "T3": "Slip 3",
    "S5": "Slip 4"
   },
-  "note": "User asked 26 Dec for at least 2 draws in slips 1-3. Set P(any >= 10) 6.64% (was 8.02% with no draws in slips 1-3)."
+  "note": "User asked 26 Dec for 3 draws in each of slips 1-3 after draw research. Set P(any >= 10) 6.63% (8.02% with no draws in slips 1-3)."
  }
 }
